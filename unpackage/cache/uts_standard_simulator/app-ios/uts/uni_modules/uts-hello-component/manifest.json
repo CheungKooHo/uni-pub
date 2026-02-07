@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/app-ios/index.uts": {
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "package.json": {
+      "md5": "9a301ff6ed0c9b21a2f223190527aeb7"
+    },
+    "utssdk/app-ios/container.vue": {
+      "md5": "00692f304430eadbb72cb5c7b1d095f6"
+    },
+    "utssdk/app-ios/index.vue": {
+      "md5": "930826fe1200be51c6c28c6de785495e"
+    }
+  }
+}

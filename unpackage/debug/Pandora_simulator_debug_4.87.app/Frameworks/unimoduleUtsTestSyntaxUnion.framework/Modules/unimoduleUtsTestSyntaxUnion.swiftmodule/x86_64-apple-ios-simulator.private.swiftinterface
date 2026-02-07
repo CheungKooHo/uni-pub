@@ -1,0 +1,346 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsTestSyntaxUnion
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsTestSyntaxUnion
+public func test1() -> Any
+public func test2(_ a: Any) -> Any
+public func testBasic()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionTest1Arg) @objcMembers public class Test1Arg : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var type: Swift.String!
+  @objc public var value: Swift.String!
+  @objc public var value1: Swift.String!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionTest2Arg) @objcMembers public class Test2Arg : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var type: Swift.String!
+  @objc public var value: Swift.String!
+  @objc public var value2: DCloudUTSFoundation.ArrayBuffer!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public typealias TestArg = DCloudUTSFoundation.UTSUnionTypeObject
+public func test1__1(_ arg: unimoduleUtsTestSyntaxUnion.Test1Arg) -> Swift.String
+public func test1__1(_ arg: unimoduleUtsTestSyntaxUnion.Test2Arg) -> DCloudUTSFoundation.ArrayBuffer
+public func test1__1(_ arg: DCloudUTSFoundation.UTSUnionTypeObject) -> Any
+#if compiler(>=5.3) && $NonescapableTypes
+public func test2__1(_ arg: unimoduleUtsTestSyntaxUnion.Test1Arg?) -> Swift.String
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func test2__1(_ arg: unimoduleUtsTestSyntaxUnion.Test2Arg?) -> DCloudUTSFoundation.ArrayBuffer
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func test2__1(_ arg: DCloudUTSFoundation.UTSUnionTypeObject?) -> Any
+#endif
+public func test3(_ arg: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.String
+public func test4(_ arg: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.String
+#if compiler(>=5.3) && $NonescapableTypes
+public func test5(_ arg: DCloudUTSFoundation.UTSUnionTypeObject?) -> Swift.String?
+#endif
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionUserMouseEvent) @objcMembers public class UserMouseEvent : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var type: Swift.String!
+  @objc public var x: Foundation.NSNumber!
+  @objc public var y: Foundation.NSNumber!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionUserKeyboardEvent) @objcMembers public class UserKeyboardEvent : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var type: Swift.String!
+  @objc public var key: Swift.String!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public typealias UserEvent = DCloudUTSFoundation.UTSUnionTypeObject
+public func handleEvent(_ event: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.String
+public func testDiscriminatedUnion() -> [Any]
+public func test1__2(_ arg1: Swift.Bool, _ arg2: Swift.Bool, _ arg3: Swift.Bool, _ arg4: Swift.Bool, _ arg5: Swift.Bool)
+#if compiler(>=5.3) && $NonescapableTypes
+public func test2__2(_ arg1: Swift.String?, _ arg2: Any, _ arg3: Any?)
+#endif
+public typealias Arg1 = Swift.String?
+#if compiler(>=5.3) && $NonescapableTypes
+public func test3__1(_ arg1: unimoduleUtsTestSyntaxUnion.Arg1, _ arg2: Any, _ arg3: Any?, _ arg4: Any?, _ arg5: Any, _ arg6: Any?)
+#endif
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionA) @objcMembers public class A : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var a: Swift.String!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionB) @objcMembers public class B : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var b: Foundation.NSNumber!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+#if compiler(>=5.3) && $NonescapableTypes
+public func test4__1(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?, _ arg2: unimoduleUtsTestSyntaxUnion.A, _ arg3: unimoduleUtsTestSyntaxUnion.B, _ arg4: DCloudUTSFoundation.UTSUnionTypeObject?, _ arg5: DCloudUTSFoundation.UTSUnionTypeObject)
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func test5__1(_ arg1: Swift.String, _ arg2: Swift.String, _ arg4: Swift.String, _ arg5: Swift.String?)
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func test6(_ arg1: (() -> Any)?, _ arg2: @escaping () -> Any?, _ arg3: Any, _ arg4: Any?)
+#endif
+public protocol TestInterface {
+  func test1(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject)
+  #if compiler(>=5.3) && $NonescapableTypes
+  func test2(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  func test3(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  func test4(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  var test5: (_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?) -> Swift.Void { get set }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  var test6: ((_ arg1: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.Void)? { get set }
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  var test7: ((_ arg1: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.Void)? { get set }
+  #endif
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionTestClass) @objcMembers public class TestClass : ObjectiveC.NSObject, unimoduleUtsTestSyntaxUnion.TestInterface, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public func test1(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject)
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func test2(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func test3(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func test4(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?)
+  #endif
+  public var test5: (_ arg1: DCloudUTSFoundation.UTSUnionTypeObject?) -> Swift.Void
+  public var test6: ((_ arg1: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.Void)?
+  public var test7: ((_ arg1: DCloudUTSFoundation.UTSUnionTypeObject) -> Swift.Void)?
+  @objc override dynamic public init()
+  @objc deinit
+}
+public protocol TestInterface2 {
+  func test1(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject)
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionTestClass2) @objcMembers public class TestClass2 : ObjectiveC.NSObject, unimoduleUtsTestSyntaxUnion.TestInterface2, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public func test1(_ arg1: DCloudUTSFoundation.UTSUnionTypeObject)
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func test7(_ test: any unimoduleUtsTestSyntaxUnion.TestInterface2)
+public func testParameterUnion()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionFish) @objcMembers public class Fish : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var swim: (() -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionBird) @objcMembers public class Bird : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var fly: (() -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionHuman) @objcMembers public class Human : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var swim: (() -> Swift.Void)?
+  @objc public var fly: (() -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func move(_ animal: DCloudUTSFoundation.UTSUnionTypeObject)
+public func move2(_ animal: DCloudUTSFoundation.UTSUnionTypeObject)
+@objc(UTSSDKModulesUtsTestSyntaxUnionTest) @objcMembers public class Test : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public var animal: DCloudUTSFoundation.UTSUnionTypeObject
+  public var animal2: DCloudUTSFoundation.UTSUnionTypeObject?
+  public init(_ animal: DCloudUTSFoundation.UTSUnionTypeObject)
+  @objc public func move()
+  @objc public func move2()
+  @objc deinit
+}
+public func testIn() -> Swift.String
+public func handlePrimitive(_ value: Any) -> Swift.String
+#if compiler(>=5.3) && $NonescapableTypes
+public func handleNullable(_ value: Swift.String?) -> Swift.String
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func handleObjectAndFunction(_ value: Any?) -> Swift.String
+#endif
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionUser) @objcMembers public class User : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String!
+  @objc public var age: Foundation.NSNumber!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func handleComplexType(_ value: Any) -> Swift.String
+public func testTypeof() -> [Any]
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionDog) @objcMembers public class Dog : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func bark() -> Swift.String
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionCat) @objcMembers public class Cat : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func meow() -> Swift.String
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func handlePet(_ pet: Any) -> Swift.String
+#if compiler(>=5.3) && $NonescapableTypes
+public func handleDate(_ date: Any?) -> Swift.String
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func handleMap(_ map: Any?) -> Swift.String?
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func handleSet(_ set: Any?) -> Foundation.NSNumber
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func testInstanceofNarrowing() -> [Any?]
+#endif
+public func testAssignments() -> [Any]
+public func padLeft(_ padding: Any, _ input: Swift.String) -> Swift.String
+public func testControlFlowAnalysis() -> [Swift.String]
+public func testSyntaxUnion() -> DCloudUTSFoundation.UTSJSONObject
+public func testSyntaxUnionByJs() -> DCloudUTSFoundation.UTSJSONObject
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestSyntaxUnionIndexSwift) @objcMembers public class UTSSDKModulesUtsTestSyntaxUnionIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_testSyntaxUnionByJs() -> DCloudUTSFoundation.UTSJSONObject
+  @objc override dynamic public init()
+  @objc deinit
+}

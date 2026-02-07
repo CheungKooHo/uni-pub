@@ -1,0 +1,20 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/index.uts": {
+      "md5": "abbfae6f4f8123cc41e8a0e1b1efbfbb"
+    },
+    "utssdk/interface.uts": {
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "utssdk/unierror.uts": {
+      "md5": "d41d8cd98f00b204e9800998ecf8427e"
+    },
+    "package.json": {
+      "md5": "ac08ca1d415236315f532e78b1c55391"
+    }
+  }
+}

@@ -1,0 +1,86 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsGetbatteryinfo
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsGetbatteryinfo
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsGetbatteryinfoGetBatteryInfoSuccess) @objcMembers public class GetBatteryInfoSuccess : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var errMsg: Swift.String!
+  @objc public var level: Foundation.NSNumber!
+  @objc public var isCharging: Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsGetbatteryinfoGetBatteryInfoOptions) @objcMembers public class GetBatteryInfoOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var success: ((_ res: unimoduleUtsGetbatteryinfo.GetBatteryInfoSuccess) -> Swift.Void)?
+  @objc public var fail: ((_ res: DCloudUTSFoundation.UniError) -> Swift.Void)?
+  @objc public var complete: ((_ res: Any) -> Swift.Void)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsGetbatteryinfoGetBatteryInfoResult) @objcMembers public class GetBatteryInfoResult : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var level: Foundation.NSNumber!
+  @objc public var isCharging: Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public typealias GetBatteryInfo = (_ options: unimoduleUtsGetbatteryinfo.GetBatteryInfoOptions) -> Swift.Void
+public typealias GetBatteryInfoSync = () -> unimoduleUtsGetbatteryinfo.GetBatteryInfoResult
+public var getBatteryInfo: (_ options: unimoduleUtsGetbatteryinfo.GetBatteryInfoOptions) -> Swift.Void
+public var getBatteryInfoSync: () -> unimoduleUtsGetbatteryinfo.GetBatteryInfoResult
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsGetbatteryinfoGetBatteryInfoOptionsJSONObject) @objcMembers public class GetBatteryInfoOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var success: DCloudUTSFoundation.UTSCallback?
+  @objc public var fail: DCloudUTSFoundation.UTSCallback?
+  @objc public var complete: DCloudUTSFoundation.UTSCallback?
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func getBatteryInfoByJs(_ options: unimoduleUtsGetbatteryinfo.GetBatteryInfoOptionsJSONObject)
+public func getBatteryInfoSyncByJs() -> unimoduleUtsGetbatteryinfo.GetBatteryInfoResult
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsGetbatteryinfoIndexSwift) @objcMembers public class UTSSDKModulesUtsGetbatteryinfoIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_getBatteryInfoByJs(_ options: unimoduleUtsGetbatteryinfo.GetBatteryInfoOptionsJSONObject)
+  @objc public static func s_getBatteryInfoSyncByJs() -> unimoduleUtsGetbatteryinfo.GetBatteryInfoResult
+  @objc override dynamic public init()
+  @objc deinit
+}

@@ -1,0 +1,11 @@
+framework module unimoduleUtsTestSyntaxUnion {
+  umbrella header "unimoduleUtsTestSyntaxUnion.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsTestSyntaxUnion.Swift {
+  header "unimoduleUtsTestSyntaxUnion-Swift.h"
+  requires objc
+}

@@ -1,0 +1,65 @@
+// 基础类型保护
+function handlePrimitive(value: string | number | boolean): string {
+    if (typeof value == "string") {
+        return (value as string).toUpperCase(); // 这里value被收窄为string类型
+    }
+    else if (typeof value == "number") {
+        return (value as number).toFixed(2); // 这里value被收窄为number类型
+    }
+    else {
+        return (value as boolean).toString(); // 这里value被收窄为boolean类型
+    }
+}
+// null的类型保护
+function handleNullable(value: string | null): string {
+    if (typeof value == "string") {
+        return value!; // value是string类型
+    }
+    else {
+        return "null"; // value是null类型
+    }
+}
+// 对象和函数的类型保护
+function handleObjectAndFunction(value: null | UTSJSONObject | string[] | (() => string)): string {
+    if (typeof value == "function") {
+        return "function"; // value是Function类型
+    }
+    else if (Array.isArray(value)) {
+        return (value as string[]).join(","); // value是string[]类型
+    }
+    else {
+        return JSON.stringify(value)!; // value是object类型
+    }
+}
+// 复杂对象的类型保护
+type User = {
+    name: string;
+    age: number;
+};
+function handleComplexType(value: string | number | User): string {
+    if (typeof value == "object") {
+        return `${(value as User).name} is ${(value as User).age}`; // value是User类型
+    }
+    else if (typeof value == "string") {
+        return (value as string).trim(); // value是string类型
+    }
+    else {
+        return (value as number).toFixed(0); // value是number类型
+    }
+}
+export function testTypeof(): any[] {
+    return [
+        handlePrimitive("hello"),
+        handlePrimitive(42 as number),
+        handlePrimitive(true),
+        handleNullable("test"),
+        handleNullable(null),
+        handleObjectAndFunction((): string => "result"),
+        handleObjectAndFunction(["a", "b"]),
+        handleObjectAndFunction({ x: 1 }),
+        handleComplexType({ name: "张三", age: 25 } as User),
+        handleComplexType("  test  "),
+        handleComplexType(42 as number), // "42"
+    ];
+}
+//# sourceMappingURL=typeof.uts.map

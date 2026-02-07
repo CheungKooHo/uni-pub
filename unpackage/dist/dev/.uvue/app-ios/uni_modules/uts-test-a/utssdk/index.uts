@@ -1,0 +1,4 @@
+export function testa(): string {
+    return "a1";
+}
+//# sourceMappingURL=index.uts.map

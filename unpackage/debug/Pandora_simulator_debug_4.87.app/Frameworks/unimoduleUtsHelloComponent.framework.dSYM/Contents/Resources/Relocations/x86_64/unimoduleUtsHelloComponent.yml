@@ -1,0 +1,74 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/var/folders/vy/3ctzzb_51fsdj79z4533kl3m0000gn/T/ios_build_device/template/xcode_ust_template/uni_modules/uts-hello-component/utssdk/app-ios/build/Debug-iphonesimulator/unimoduleUtsHelloComponent.framework/unimoduleUtsHelloComponent'
+relocations:
+  - { offset: 0xE6669, size: 0x8, addend: 0x0, symName: _unimoduleUtsHelloComponentVersionString, symObjAddr: 0x0, symBinAddr: 0x6570, symSize: 0x0 }
+  - { offset: 0xE669E, size: 0x8, addend: 0x0, symName: _unimoduleUtsHelloComponentVersionNumber, symObjAddr: 0x38, symBinAddr: 0x65A8, symSize: 0x0 }
+  - { offset: 0xE66DB, size: 0x8, addend: 0x0, symName: '+[DCloudUTSConfig load]', symObjAddr: 0x0, symBinAddr: 0x1410, symSize: 0xA0 }
+  - { offset: 0xE66E9, size: 0x8, addend: 0x0, symName: '+[DCloudUTSConfig load]', symObjAddr: 0x0, symBinAddr: 0x1410, symSize: 0xA0 }
+  - { offset: 0xE670F, size: 0x8, addend: 0x0, symName: _load.onceToken, symObjAddr: 0x2078, symBinAddr: 0x80F8, symSize: 0x0 }
+  - { offset: 0xE679F, size: 0x8, addend: 0x0, symName: '___23+[DCloudUTSConfig load]_block_invoke', symObjAddr: 0xA0, symBinAddr: 0x14B0, symSize: 0x5F7 }
+  - { offset: 0xE6B21, size: 0x8, addend: 0x0, symName: '_$sSo6UIViewCMa', symObjAddr: 0x60, symBinAddr: 0x1B10, symSize: 0x50 }
+  - { offset: 0xE6B35, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0CMa', symObjAddr: 0x7D0, symBinAddr: 0x2280, symSize: 0x20 }
+  - { offset: 0xE6BD6, size: 0x8, addend: 0x0, symName: ___swift_instantiateConcreteTypeFromMangledNameV2, symObjAddr: 0xC10, symBinAddr: 0x26C0, symSize: 0x60 }
+  - { offset: 0xE6BEA, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerCMa', symObjAddr: 0xD70, symBinAddr: 0x2820, symSize: 0x20 }
+  - { offset: 0xE6E97, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvpACTK', symObjAddr: 0xFF0, symBinAddr: 0x2A80, symSize: 0x70 }
+  - { offset: 0xE6EAF, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvpACTk', symObjAddr: 0x1060, symBinAddr: 0x2AF0, symSize: 0x80 }
+  - { offset: 0xE6EC7, size: 0x8, addend: 0x0, symName: '_$sSo8UIButtonCMa', symObjAddr: 0x1450, symBinAddr: 0x2EC0, symSize: 0x50 }
+  - { offset: 0xE6EDB, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C8__$$inityyFyyp_yptcfU_TA', symObjAddr: 0x1950, symBinAddr: 0x33C0, symSize: 0x10 }
+  - { offset: 0xE6EEF, size: 0x8, addend: 0x0, symName: '_$sypypIegnn_yXlyXlIeyByy_TR', symObjAddr: 0x1960, symBinAddr: 0x33D0, symSize: 0xA0 }
+  - { offset: 0xE6F07, size: 0x8, addend: 0x0, symName: _block_copy_helper, symObjAddr: 0x1A00, symBinAddr: 0x3470, symSize: 0x40 }
+  - { offset: 0xE6F1B, size: 0x8, addend: 0x0, symName: _block_destroy_helper, symObjAddr: 0x1A40, symBinAddr: 0x34B0, symSize: 0x10 }
+  - { offset: 0xE6F2F, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0CMa', symObjAddr: 0x21C0, symBinAddr: 0x3C30, symSize: 0x20 }
+  - { offset: 0xE6F43, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0CfETo', symObjAddr: 0x2590, symBinAddr: 0x4000, symSize: 0x50 }
+  - { offset: 0xE6F71, size: 0x8, addend: 0x0, symName: '_$sSSWOh', symObjAddr: 0x25E0, symBinAddr: 0x4050, symSize: 0x20 }
+  - { offset: 0xE6F85, size: 0x8, addend: 0x0, symName: '_$sSSWOc', symObjAddr: 0x26E0, symBinAddr: 0x4150, symSize: 0x40 }
+  - { offset: 0xE6F99, size: 0x8, addend: 0x0, symName: ___swift_destroy_boxed_opaque_existential_0, symObjAddr: 0x2720, symBinAddr: 0x4190, symSize: 0x50 }
+  - { offset: 0xE6FAD, size: 0x8, addend: 0x0, symName: '_$sSa12_endMutationyyF', symObjAddr: 0x27B0, symBinAddr: 0x4220, symSize: 0x6 }
+  - { offset: 0xE7052, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0C6NVLoadSo6UIViewCyF', symObjAddr: 0x0, symBinAddr: 0x1AB0, symSize: 0x60 }
+  - { offset: 0xE709A, size: 0x8, addend: 0x0, symName: '_$sSo6UIViewCABycfC', symObjAddr: 0xB0, symBinAddr: 0x1B60, symSize: 0x30 }
+  - { offset: 0xE70AE, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0C6NVLoadSo6UIViewCyFTo', symObjAddr: 0xE0, symBinAddr: 0x1B90, symSize: 0x50 }
+  - { offset: 0xE70F3, size: 0x8, addend: 0x0, symName: '_$ss27_finalizeUninitializedArrayySayxGABnlF', symObjAddr: 0xC70, symBinAddr: 0x2720, symSize: 0x40 }
+  - { offset: 0xE718A, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfC', symObjAddr: 0x130, symBinAddr: 0x1BE0, symSize: 0x280 }
+  - { offset: 0xE719E, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfc', symObjAddr: 0x3B0, symBinAddr: 0x1E60, symSize: 0x420 }
+  - { offset: 0xE722B, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfcTo', symObjAddr: 0x7F0, symBinAddr: 0x22A0, symSize: 0x240 }
+  - { offset: 0xE723F, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0CACycfC', symObjAddr: 0xA30, symBinAddr: 0x24E0, symSize: 0x20 }
+  - { offset: 0xE7253, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0CACycfc', symObjAddr: 0xA50, symBinAddr: 0x2500, symSize: 0x70 }
+  - { offset: 0xE7277, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0CACycfcTo', symObjAddr: 0xAC0, symBinAddr: 0x2570, symSize: 0x20 }
+  - { offset: 0xE7291, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc9ContainerD0CfD', symObjAddr: 0xAE0, symBinAddr: 0x2590, symSize: 0x40 }
+  - { offset: 0xE72B5, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerC06buttonF0yyF', symObjAddr: 0xB20, symBinAddr: 0x25D0, symSize: 0xF0 }
+  - { offset: 0xE72D9, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerC06buttonF0yyFTo', symObjAddr: 0xCB0, symBinAddr: 0x2760, symSize: 0x30 }
+  - { offset: 0xE72F3, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerCACycfC', symObjAddr: 0xCE0, symBinAddr: 0x2790, symSize: 0x20 }
+  - { offset: 0xE7307, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerCACycfc', symObjAddr: 0xD00, symBinAddr: 0x27B0, symSize: 0x70 }
+  - { offset: 0xE732B, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerCACycfcTo', symObjAddr: 0xD90, symBinAddr: 0x2840, symSize: 0x20 }
+  - { offset: 0xE733F, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent19ButtonClickListsnerCfD', symObjAddr: 0xDB0, symBinAddr: 0x2860, symSize: 0x40 }
+  - { offset: 0xE7363, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvgTo', symObjAddr: 0xE10, symBinAddr: 0x28A0, symSize: 0x70 }
+  - { offset: 0xE7377, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvg', symObjAddr: 0xE80, symBinAddr: 0x2910, symSize: 0x70 }
+  - { offset: 0xE739B, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvsTo', symObjAddr: 0xEF0, symBinAddr: 0x2980, symSize: 0x60 }
+  - { offset: 0xE73AF, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvs', symObjAddr: 0xF50, symBinAddr: 0x29E0, symSize: 0xA0 }
+  - { offset: 0xE73E2, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvM', symObjAddr: 0x10E0, symBinAddr: 0x2B70, symSize: 0x50 }
+  - { offset: 0xE7406, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvM.resume.0', symObjAddr: 0x1130, symBinAddr: 0x2BC0, symSize: 0x30 }
+  - { offset: 0xE7427, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C19buttonClickListsner33_ABE8CB86D9B9CF405A479AD512451963LLAA06ButtongH0Cvg', symObjAddr: 0x1180, symBinAddr: 0x2BF0, symSize: 0x70 }
+  - { offset: 0xE744B, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C19buttonClickListsner33_ABE8CB86D9B9CF405A479AD512451963LLAA06ButtongH0Cvs', symObjAddr: 0x11F0, symBinAddr: 0x2C60, symSize: 0x90 }
+  - { offset: 0xE747E, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C19buttonClickListsner33_ABE8CB86D9B9CF405A479AD512451963LLAA06ButtongH0CvM', symObjAddr: 0x1280, symBinAddr: 0x2CF0, symSize: 0x50 }
+  - { offset: 0xE74A2, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C19buttonClickListsner33_ABE8CB86D9B9CF405A479AD512451963LLAA06ButtongH0CvM.resume.0', symObjAddr: 0x12D0, symBinAddr: 0x2D40, symSize: 0x30 }
+  - { offset: 0xE74C3, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C6NVLoadSo8UIButtonCyF', symObjAddr: 0x1300, symBinAddr: 0x2D70, symSize: 0x150 }
+  - { offset: 0xE7529, size: 0x8, addend: 0x0, symName: '_$sSo8UIButtonCABycfC', symObjAddr: 0x14A0, symBinAddr: 0x2F10, symSize: 0x30 }
+  - { offset: 0xE753D, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C6NVLoadSo8UIButtonCyFTo', symObjAddr: 0x14D0, symBinAddr: 0x2F40, symSize: 0x50 }
+  - { offset: 0xE7551, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C5doSthyySSF', symObjAddr: 0x1520, symBinAddr: 0x2F90, symSize: 0xF0 }
+  - { offset: 0xE7584, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C5doSthyySSFTo', symObjAddr: 0x1610, symBinAddr: 0x3080, symSize: 0x70 }
+  - { offset: 0xE75A4, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C18wx_export_method_0SSyFZ', symObjAddr: 0x1680, symBinAddr: 0x30F0, symSize: 0x30 }
+  - { offset: 0xE75CE, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C18wx_export_method_0SSyFZTo', symObjAddr: 0x16B0, symBinAddr: 0x3120, symSize: 0x50 }
+  - { offset: 0xE75E2, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C8__$$inityyF', symObjAddr: 0x1700, symBinAddr: 0x3170, symSize: 0x100 }
+  - { offset: 0xE7605, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C8__$$inityyFyyp_yptcfU_', symObjAddr: 0x1800, symBinAddr: 0x3270, symSize: 0x110 }
+  - { offset: 0xE766E, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C8__$$inityyFTo', symObjAddr: 0x1A50, symBinAddr: 0x34C0, symSize: 0x30 }
+  - { offset: 0xE7682, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfC', symObjAddr: 0x1A80, symBinAddr: 0x34F0, symSize: 0x280 }
+  - { offset: 0xE7696, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfc', symObjAddr: 0x1D00, symBinAddr: 0x3770, symSize: 0x4C0 }
+  - { offset: 0xE770A, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfcTo', symObjAddr: 0x21E0, symBinAddr: 0x3C50, symSize: 0x240 }
+  - { offset: 0xE771E, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0CACycfC', symObjAddr: 0x2420, symBinAddr: 0x3E90, symSize: 0x20 }
+  - { offset: 0xE7732, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0CACycfc', symObjAddr: 0x2440, symBinAddr: 0x3EB0, symSize: 0xF0 }
+  - { offset: 0xE7756, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0CACycfcTo', symObjAddr: 0x2530, symBinAddr: 0x3FA0, symSize: 0x20 }
+  - { offset: 0xE776A, size: 0x8, addend: 0x0, symName: '_$s26unimoduleUtsHelloComponent0bc4ViewD0CfD', symObjAddr: 0x2550, symBinAddr: 0x3FC0, symSize: 0x40 }
+  - { offset: 0xE778E, size: 0x8, addend: 0x0, symName: '_$sSo6UIViewCABycfcTO', symObjAddr: 0x2770, symBinAddr: 0x41E0, symSize: 0x20 }
+  - { offset: 0xE77A2, size: 0x8, addend: 0x0, symName: '_$sSo8UIButtonCABycfcTO', symObjAddr: 0x2790, symBinAddr: 0x4200, symSize: 0x20 }
+...

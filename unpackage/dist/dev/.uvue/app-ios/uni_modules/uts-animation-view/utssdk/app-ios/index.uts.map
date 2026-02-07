@@ -1,0 +1,1 @@
+{"version":3,"file":"index.uts","sourceRoot":"","sources":["uni_modules/uts-animation-view/utssdk/app-ios/index.uts"],"names":[],"mappings":"AACA;;GAEG;AACH,MAAM,UAAU,yBAAyB,IAAG,OAAO;IAClD,OAAO,IAAI,CAAA;AACZ,CAAC","sourcesContent":["\n/**\n * 判断当前的基座是否已经集成了sdk, 即是否是自定义基座\n */\nexport function checkHasLottieIntegration():boolean{\t\n\treturn true\n}\n"]}

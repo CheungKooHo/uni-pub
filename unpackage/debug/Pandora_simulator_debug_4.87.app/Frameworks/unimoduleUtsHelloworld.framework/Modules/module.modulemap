@@ -1,0 +1,11 @@
+framework module unimoduleUtsHelloworld {
+  umbrella header "unimoduleUtsHelloworld.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsHelloworld.Swift {
+  header "unimoduleUtsHelloworld-Swift.h"
+  requires objc
+}

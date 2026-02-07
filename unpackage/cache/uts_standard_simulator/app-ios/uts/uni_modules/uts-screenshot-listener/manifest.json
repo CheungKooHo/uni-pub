@@ -1,0 +1,17 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/app-ios/index.uts": {
+      "md5": "fa8432834c328c453cf20093e3019a55"
+    },
+    "utssdk/interface.uts": {
+      "md5": "4d1192abe2f489a200a6904ddc008952"
+    },
+    "package.json": {
+      "md5": "83c69d74a4f462512fd7da1b0d3c81c3"
+    }
+  }
+}

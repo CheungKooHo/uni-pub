@@ -1,0 +1,5034 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "unimoduleUtsAdvance",
+    "printedName": "unimoduleUtsAdvance",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "DCloudUTSFoundation",
+        "printedName": "DCloudUTSFoundation",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsAdvance"
+      },
+      {
+        "kind": "Import",
+        "name": "Dispatch",
+        "printedName": "Dispatch",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsAdvance"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsAdvance"
+      },
+      {
+        "kind": "Function",
+        "name": "addViewToDecorView",
+        "printedName": "addViewToDecorView()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance014addViewToDecorE0yyF",
+        "mangledName": "$s19unimoduleUtsAdvance014addViewToDecorE0yyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "removeViewToDecorView",
+        "printedName": "removeViewToDecorView()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance017removeViewToDecorE0yyF",
+        "mangledName": "$s19unimoduleUtsAdvance017removeViewToDecorE0yyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "initAppLifecycle",
+        "printedName": "initAppLifecycle()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance16initAppLifecycleyyF",
+        "mangledName": "$s19unimoduleUtsAdvance16initAppLifecycleyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "getLogoPath",
+        "printedName": "getLogoPath()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance11getLogoPathyyF",
+        "mangledName": "$s19unimoduleUtsAdvance11getLogoPathyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "playAssetAudio",
+        "printedName": "playAssetAudio()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance14playAssetAudioyyF",
+        "mangledName": "$s19unimoduleUtsAdvance14playAssetAudioyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TimerOptions",
+        "printedName": "TimerOptions",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)__$getOriginalPosition",
+            "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapH0CSgyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "start",
+            "printedName": "start",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(py)start",
+            "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC5startySScSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)start",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC5startySScSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)setStart:",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC5startySScSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance12TimerOptionsC5startySScSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC5startySScSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "work",
+            "printedName": "work",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(py)work",
+            "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC4workySScSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)work",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC4workySScSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)setWork:",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC4workySScSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance12TimerOptionsC4workySScSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC4workySScSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:19unimoduleUtsAdvance12TimerOptionsCyypSgSScip",
+            "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsCyypSgSScip",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)objectForKeyedSubscript:",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsCyypSgSScig",
+                "moduleName": "unimoduleUtsAdvance",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)setObject:forKeyedSubscript:",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsCyypSgSScis",
+                "moduleName": "unimoduleUtsAdvance",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance12TimerOptionsCyypSgSSciM",
+                "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsCyypSgSSciM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerOptions",
+                "printedName": "unimoduleUtsAdvance.TimerOptions",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerOptions",
+                "printedName": "unimoduleUtsAdvance.TimerOptions",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSJSONObject",
+                "printedName": "DCloudUTSFoundation.UTSJSONObject",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions(im)init:",
+            "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsCyAC19DCloudUTSFoundation13UTSJSONObjectCcfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions",
+        "mangledName": "$s19unimoduleUtsAdvance12TimerOptionsC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceTimerOptions",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UTSObject",
+            "printedName": "UTSObject",
+            "usr": "s:19DCloudUTSFoundation9UTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation9UTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSObject",
+            "printedName": "IUTSObject",
+            "usr": "s:19DCloudUTSFoundation10IUTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation10IUTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DCUTSSequence",
+            "printedName": "DCUTSSequence",
+            "usr": "s:19DCloudUTSFoundation13DCUTSSequenceP",
+            "mangledName": "$s19DCloudUTSFoundation13DCUTSSequenceP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DCUniIterator",
+                    "printedName": "DCloudUTSFoundation.DCUniIterator",
+                    "usr": "s:19DCloudUTSFoundation13DCUniIteratorV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TimerResult",
+        "printedName": "TimerResult",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)__$getOriginalPosition",
+            "mangledName": "$s19unimoduleUtsAdvance11TimerResultC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapH0CSgyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "name",
+            "printedName": "name",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(py)name",
+            "mangledName": "$s19unimoduleUtsAdvance11TimerResultC4nameSSSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)name",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultC4nameSSSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)setName:",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultC4nameSSSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance11TimerResultC4nameSSSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultC4nameSSSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "taskId",
+            "printedName": "taskId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.NSNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSNumber",
+                    "printedName": "Foundation.NSNumber",
+                    "usr": "c:objc(cs)NSNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(py)taskId",
+            "mangledName": "$s19unimoduleUtsAdvance11TimerResultC6taskIdSo8NSNumberCSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)taskId",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultC6taskIdSo8NSNumberCSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)setTaskId:",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultC6taskIdSo8NSNumberCSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance11TimerResultC6taskIdSo8NSNumberCSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultC6taskIdSo8NSNumberCSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:19unimoduleUtsAdvance11TimerResultCyypSgSScip",
+            "mangledName": "$s19unimoduleUtsAdvance11TimerResultCyypSgSScip",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)objectForKeyedSubscript:",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultCyypSgSScig",
+                "moduleName": "unimoduleUtsAdvance",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)setObject:forKeyedSubscript:",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultCyypSgSScis",
+                "moduleName": "unimoduleUtsAdvance",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance11TimerResultCyypSgSSciM",
+                "mangledName": "$s19unimoduleUtsAdvance11TimerResultCyypSgSSciM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerResult",
+                "printedName": "unimoduleUtsAdvance.TimerResult",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance11TimerResultCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerResult",
+                "printedName": "unimoduleUtsAdvance.TimerResult",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSJSONObject",
+                "printedName": "DCloudUTSFoundation.UTSJSONObject",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult(im)init:",
+            "mangledName": "$s19unimoduleUtsAdvance11TimerResultCyAC19DCloudUTSFoundation13UTSJSONObjectCcfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult",
+        "mangledName": "$s19unimoduleUtsAdvance11TimerResultC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceTimerResult",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UTSObject",
+            "printedName": "UTSObject",
+            "usr": "s:19DCloudUTSFoundation9UTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation9UTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSObject",
+            "printedName": "IUTSObject",
+            "usr": "s:19DCloudUTSFoundation10IUTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation10IUTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DCUTSSequence",
+            "printedName": "DCUTSSequence",
+            "usr": "s:19DCloudUTSFoundation13DCUTSSequenceP",
+            "mangledName": "$s19DCloudUTSFoundation13DCUTSSequenceP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DCUniIterator",
+                    "printedName": "DCloudUTSFoundation.DCUniIterator",
+                    "usr": "s:19DCloudUTSFoundation13DCUniIteratorV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "doTimerTask",
+        "printedName": "doTimerTask(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "TimerResult",
+            "printedName": "unimoduleUtsAdvance.TimerResult",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "TimerOptions",
+            "printedName": "unimoduleUtsAdvance.TimerOptions",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance11doTimerTaskyAA0E6ResultCAA0E7OptionsCF",
+        "mangledName": "$s19unimoduleUtsAdvance11doTimerTaskyAA0E6ResultCAA0E7OptionsCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "doIntervalTask",
+        "printedName": "doIntervalTask(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "TimerResult",
+            "printedName": "unimoduleUtsAdvance.TimerResult",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "TimerOptions",
+            "printedName": "unimoduleUtsAdvance.TimerOptions",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance14doIntervalTaskyAA11TimerResultCAA0G7OptionsCF",
+        "mangledName": "$s19unimoduleUtsAdvance14doIntervalTaskyAA11TimerResultCAA0G7OptionsCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "clearIntervalTask",
+        "printedName": "clearIntervalTask(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "TimerResult",
+            "printedName": "unimoduleUtsAdvance.TimerResult",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "NSNumber",
+            "printedName": "Foundation.NSNumber",
+            "usr": "c:objc(cs)NSNumber"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance17clearIntervalTaskyAA11TimerResultCSo8NSNumberCF",
+        "mangledName": "$s19unimoduleUtsAdvance17clearIntervalTaskyAA11TimerResultCSo8NSNumberCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "AdvanceModuleGloabInfo",
+        "printedName": "AdvanceModuleGloabInfo",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo(im)__$getOriginalPosition",
+            "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapI0CSgyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "imageView",
+            "printedName": "imageView",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIImageView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIImageView",
+                    "printedName": "UIKit.UIImageView",
+                    "usr": "c:objc(cs)UIImageView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo(cpy)imageView",
+            "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoC9imageViewSo07UIImageH0CSgvpZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIImageView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIImageView",
+                        "printedName": "UIKit.UIImageView",
+                        "usr": "c:objc(cs)UIImageView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo(cm)imageView",
+                "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoC9imageViewSo07UIImageH0CSgvgZ",
+                "moduleName": "unimoduleUtsAdvance",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIImageView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIImageView",
+                        "printedName": "UIKit.UIImageView",
+                        "usr": "c:objc(cs)UIImageView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo(cm)setImageView:",
+                "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoC9imageViewSo07UIImageH0CSgvsZ",
+                "moduleName": "unimoduleUtsAdvance",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance0C15ModuleGloabInfoC9imageViewSo07UIImageH0CSgvMZ",
+                "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoC9imageViewSo07UIImageH0CSgvMZ",
+                "moduleName": "unimoduleUtsAdvance",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "AdvanceModuleGloabInfo",
+                "printedName": "unimoduleUtsAdvance.AdvanceModuleGloabInfo",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo",
+        "mangledName": "$s19unimoduleUtsAdvance0C15ModuleGloabInfoC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "getResourcePath",
+        "printedName": "getResourcePath(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance15getResourcePathyySSF",
+        "mangledName": "$s19unimoduleUtsAdvance15getResourcePathyySSF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "removeExampleImageView",
+        "printedName": "removeExampleImageView()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance22removeExampleImageViewyyF",
+        "mangledName": "$s19unimoduleUtsAdvance22removeExampleImageViewyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "inputArray",
+        "printedName": "inputArray(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Array",
+            "printedName": "[Swift.String]",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "usr": "s:Sa"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance10inputArrayySbSaySSGF",
+        "mangledName": "$s19unimoduleUtsAdvance10inputArrayySbSaySSGF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ParamOptions",
+        "printedName": "ParamOptions",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)__$getOriginalPosition",
+            "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapH0CSgyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "title",
+            "printedName": "title",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(py)title",
+            "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5titleSSSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)title",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5titleSSSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)setTitle:",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5titleSSSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance12ParamOptionsC5titleSSSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5titleSSSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "array",
+            "printedName": "array",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(py)array",
+            "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5arraySaySSGSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)array",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5arraySaySSGSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)setArray:",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5arraySaySSGSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance12ParamOptionsC5arraySaySSGSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC5arraySaySSGSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:19unimoduleUtsAdvance12ParamOptionsCyypSgSScip",
+            "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsCyypSgSScip",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)objectForKeyedSubscript:",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsCyypSgSScig",
+                "moduleName": "unimoduleUtsAdvance",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)setObject:forKeyedSubscript:",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsCyypSgSScis",
+                "moduleName": "unimoduleUtsAdvance",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance12ParamOptionsCyypSgSSciM",
+                "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsCyypSgSSciM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ParamOptions",
+                "printedName": "unimoduleUtsAdvance.ParamOptions",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ParamOptions",
+                "printedName": "unimoduleUtsAdvance.ParamOptions",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSJSONObject",
+                "printedName": "DCloudUTSFoundation.UTSJSONObject",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions(im)init:",
+            "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsCyAC19DCloudUTSFoundation13UTSJSONObjectCcfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions",
+        "mangledName": "$s19unimoduleUtsAdvance12ParamOptionsC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceParamOptions",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UTSObject",
+            "printedName": "UTSObject",
+            "usr": "s:19DCloudUTSFoundation9UTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation9UTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSObject",
+            "printedName": "IUTSObject",
+            "usr": "s:19DCloudUTSFoundation10IUTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation10IUTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DCUTSSequence",
+            "printedName": "DCUTSSequence",
+            "usr": "s:19DCloudUTSFoundation13DCUTSSequenceP",
+            "mangledName": "$s19DCloudUTSFoundation13DCUTSSequenceP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DCUniIterator",
+                    "printedName": "DCloudUTSFoundation.DCUniIterator",
+                    "usr": "s:19DCloudUTSFoundation13DCUniIteratorV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "inputParam",
+        "printedName": "inputParam(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "ParamOptions",
+            "printedName": "unimoduleUtsAdvance.ParamOptions",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance10inputParamySbAA0E7OptionsCF",
+        "mangledName": "$s19unimoduleUtsAdvance10inputParamySbAA0E7OptionsCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "returnArray",
+        "printedName": "returnArray()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Array",
+            "printedName": "[Swift.String]",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "usr": "s:Sa"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance11returnArraySaySSGyF",
+        "mangledName": "$s19unimoduleUtsAdvance11returnArraySaySSGyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "returnParam",
+        "printedName": "returnParam()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "ParamOptions",
+            "printedName": "unimoduleUtsAdvance.ParamOptions",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance11returnParamAA0E7OptionsCyF",
+        "mangledName": "$s19unimoduleUtsAdvance11returnParamAA0E7OptionsCyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "callbackArray",
+        "printedName": "callbackArray(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeFunc",
+            "name": "Function",
+            "printedName": "([Swift.String]) -> ()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ]
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance13callbackArrayyyySaySSGcF",
+        "mangledName": "$s19unimoduleUtsAdvance13callbackArrayyyySaySSGcF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "callbackParam",
+        "printedName": "callbackParam(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeFunc",
+            "name": "Function",
+            "printedName": "(unimoduleUtsAdvance.ParamOptions) -> ()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ParamOptions",
+                "printedName": "unimoduleUtsAdvance.ParamOptions",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+              }
+            ]
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance13callbackParamyyyAA0E7OptionsCcF",
+        "mangledName": "$s19unimoduleUtsAdvance13callbackParamyyyAA0E7OptionsCcF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logStrTest",
+        "printedName": "logStrTest()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance10logStrTestyyF",
+        "mangledName": "$s19unimoduleUtsAdvance10logStrTestyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logFloatTest",
+        "printedName": "logFloatTest()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance12logFloatTestyyF",
+        "mangledName": "$s19unimoduleUtsAdvance12logFloatTestyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logIntTest",
+        "printedName": "logIntTest()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance10logIntTestyyF",
+        "mangledName": "$s19unimoduleUtsAdvance10logIntTestyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logObjectTest",
+        "printedName": "logObjectTest()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance13logObjectTestyyF",
+        "mangledName": "$s19unimoduleUtsAdvance13logObjectTestyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logFunctionTest",
+        "printedName": "logFunctionTest()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance15logFunctionTestyyF",
+        "mangledName": "$s19unimoduleUtsAdvance15logFunctionTestyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "User",
+        "printedName": "User",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser(im)__$getOriginalPosition",
+            "mangledName": "$s19unimoduleUtsAdvance4UserC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapG0CSgyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "User",
+                "printedName": "unimoduleUtsAdvance.User",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser(im)init::",
+            "mangledName": "$s19unimoduleUtsAdvance4UserCyACSS_Sitcfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "describeSelf",
+            "printedName": "describeSelf()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser(im)describeSelf",
+            "mangledName": "$s19unimoduleUtsAdvance4UserC12describeSelfSSyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "User",
+                "printedName": "unimoduleUtsAdvance.User",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance4UserCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser",
+        "mangledName": "$s19unimoduleUtsAdvance4UserC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceUser",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "addViewToDecorViewByJs",
+        "printedName": "addViewToDecorViewByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance014addViewToDecorE4ByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance014addViewToDecorE4ByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "removeViewToDecorViewByJs",
+        "printedName": "removeViewToDecorViewByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance017removeViewToDecorE4ByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance017removeViewToDecorE4ByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "initAppLifecycleByJs",
+        "printedName": "initAppLifecycleByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance20initAppLifecycleByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance20initAppLifecycleByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "getLogoPathByJs",
+        "printedName": "getLogoPathByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance15getLogoPathByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance15getLogoPathByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "playAssetAudioByJs",
+        "printedName": "playAssetAudioByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance18playAssetAudioByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance18playAssetAudioByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "TimerOptionsJSONObject",
+        "printedName": "TimerOptionsJSONObject",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "start",
+            "printedName": "start",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "DCloudUTSFoundation.UTSCallback?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSCallback",
+                    "printedName": "DCloudUTSFoundation.UTSCallback",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(py)start",
+            "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC5start19DCloudUTSFoundation11UTSCallbackCSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(im)start",
+                "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC5start19DCloudUTSFoundation11UTSCallbackCSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(im)setStart:",
+                "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC5start19DCloudUTSFoundation11UTSCallbackCSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance22TimerOptionsJSONObjectC5start19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC5start19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "work",
+            "printedName": "work",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "DCloudUTSFoundation.UTSCallback?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSCallback",
+                    "printedName": "DCloudUTSFoundation.UTSCallback",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(py)work",
+            "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC4work19DCloudUTSFoundation11UTSCallbackCSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(im)work",
+                "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC4work19DCloudUTSFoundation11UTSCallbackCSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(im)setWork:",
+                "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC4work19DCloudUTSFoundation11UTSCallbackCSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance22TimerOptionsJSONObjectC4work19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC4work19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerOptionsJSONObject",
+                "printedName": "unimoduleUtsAdvance.TimerOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject",
+        "mangledName": "$s19unimoduleUtsAdvance22TimerOptionsJSONObjectC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceTimerOptionsJSONObject",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "doTimerTaskByJs",
+        "printedName": "doTimerTaskByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "TimerResult",
+            "printedName": "unimoduleUtsAdvance.TimerResult",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "TimerOptionsJSONObject",
+            "printedName": "unimoduleUtsAdvance.TimerOptionsJSONObject",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance15doTimerTaskByJsyAA0E6ResultCAA0E17OptionsJSONObjectCF",
+        "mangledName": "$s19unimoduleUtsAdvance15doTimerTaskByJsyAA0E6ResultCAA0E17OptionsJSONObjectCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "doIntervalTaskByJs",
+        "printedName": "doIntervalTaskByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "TimerResult",
+            "printedName": "unimoduleUtsAdvance.TimerResult",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "TimerOptionsJSONObject",
+            "printedName": "unimoduleUtsAdvance.TimerOptionsJSONObject",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance18doIntervalTaskByJsyAA11TimerResultCAA0I17OptionsJSONObjectCF",
+        "mangledName": "$s19unimoduleUtsAdvance18doIntervalTaskByJsyAA11TimerResultCAA0I17OptionsJSONObjectCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "clearIntervalTaskByJs",
+        "printedName": "clearIntervalTaskByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "TimerResult",
+            "printedName": "unimoduleUtsAdvance.TimerResult",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "NSNumber",
+            "printedName": "Foundation.NSNumber",
+            "usr": "c:objc(cs)NSNumber"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance21clearIntervalTaskByJsyAA11TimerResultCSo8NSNumberCF",
+        "mangledName": "$s19unimoduleUtsAdvance21clearIntervalTaskByJsyAA11TimerResultCSo8NSNumberCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "getResourcePathByJs",
+        "printedName": "getResourcePathByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance19getResourcePathByJsyySSF",
+        "mangledName": "$s19unimoduleUtsAdvance19getResourcePathByJsyySSF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "removeExampleImageViewByJs",
+        "printedName": "removeExampleImageViewByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance26removeExampleImageViewByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance26removeExampleImageViewByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "inputArrayByJs",
+        "printedName": "inputArrayByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Array",
+            "printedName": "[Swift.String]",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "usr": "s:Sa"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance14inputArrayByJsySbSaySSGF",
+        "mangledName": "$s19unimoduleUtsAdvance14inputArrayByJsySbSaySSGF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ParamOptionsJSONObject",
+        "printedName": "ParamOptionsJSONObject",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "title",
+            "printedName": "title",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(py)title",
+            "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5titleSSSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(im)title",
+                "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5titleSSSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(im)setTitle:",
+                "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5titleSSSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance22ParamOptionsJSONObjectC5titleSSSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5titleSSSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "array",
+            "printedName": "array",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(py)array",
+            "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5arraySaySSGSgvp",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(im)array",
+                "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5arraySaySSGSgvg",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(im)setArray:",
+                "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5arraySaySSGSgvs",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:19unimoduleUtsAdvance22ParamOptionsJSONObjectC5arraySaySSGSgvM",
+                "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC5arraySaySSGSgvM",
+                "moduleName": "unimoduleUtsAdvance",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ParamOptionsJSONObject",
+                "printedName": "unimoduleUtsAdvance.ParamOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject",
+        "mangledName": "$s19unimoduleUtsAdvance22ParamOptionsJSONObjectC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceParamOptionsJSONObject",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "inputParamByJs",
+        "printedName": "inputParamByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "ParamOptionsJSONObject",
+            "printedName": "unimoduleUtsAdvance.ParamOptionsJSONObject",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance14inputParamByJsySbAA0E17OptionsJSONObjectCF",
+        "mangledName": "$s19unimoduleUtsAdvance14inputParamByJsySbAA0E17OptionsJSONObjectCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "returnArrayByJs",
+        "printedName": "returnArrayByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Array",
+            "printedName": "[Swift.String]",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "usr": "s:Sa"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance15returnArrayByJsSaySSGyF",
+        "mangledName": "$s19unimoduleUtsAdvance15returnArrayByJsSaySSGyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "returnParamByJs",
+        "printedName": "returnParamByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "ParamOptions",
+            "printedName": "unimoduleUtsAdvance.ParamOptions",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance15returnParamByJsAA0E7OptionsCyF",
+        "mangledName": "$s19unimoduleUtsAdvance15returnParamByJsAA0E7OptionsCyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "callbackArrayByJs",
+        "printedName": "callbackArrayByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "UTSCallback",
+            "printedName": "DCloudUTSFoundation.UTSCallback",
+            "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance17callbackArrayByJsyy19DCloudUTSFoundation11UTSCallbackCF",
+        "mangledName": "$s19unimoduleUtsAdvance17callbackArrayByJsyy19DCloudUTSFoundation11UTSCallbackCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "callbackParamByJs",
+        "printedName": "callbackParamByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "UTSCallback",
+            "printedName": "DCloudUTSFoundation.UTSCallback",
+            "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance17callbackParamByJsyy19DCloudUTSFoundation11UTSCallbackCF",
+        "mangledName": "$s19unimoduleUtsAdvance17callbackParamByJsyy19DCloudUTSFoundation11UTSCallbackCF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logStrTestByJs",
+        "printedName": "logStrTestByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance14logStrTestByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance14logStrTestByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logFloatTestByJs",
+        "printedName": "logFloatTestByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance16logFloatTestByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance16logFloatTestByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logIntTestByJs",
+        "printedName": "logIntTestByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance14logIntTestByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance14logIntTestByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logObjectTestByJs",
+        "printedName": "logObjectTestByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance17logObjectTestByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance17logObjectTestByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "logFunctionTestByJs",
+        "printedName": "logFunctionTestByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:19unimoduleUtsAdvance19logFunctionTestByJsyyF",
+        "mangledName": "$s19unimoduleUtsAdvance19logFunctionTestByJsyyF",
+        "moduleName": "unimoduleUtsAdvance",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UserByJs",
+        "printedName": "UserByJs",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "describeSelfByJs",
+            "printedName": "describeSelfByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUserByJs(im)describeSelfByJs",
+            "mangledName": "$s19unimoduleUtsAdvance8UserByJsC012describeSelfeF0SSyF",
+            "moduleName": "unimoduleUtsAdvance",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UserByJs",
+                "printedName": "unimoduleUtsAdvance.UserByJs",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUserByJs"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUserByJs(im)init::",
+            "mangledName": "$s19unimoduleUtsAdvance8UserByJsCyACSS_Sitcfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init::",
+            "declAttributes": [
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUserByJs",
+        "mangledName": "$s19unimoduleUtsAdvance8UserByJsC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceUserByJs",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceUser",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "unimoduleUtsAdvance.User",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UTSSDKModulesUtsAdvanceIndexSwift",
+        "printedName": "UTSSDKModulesUtsAdvanceIndexSwift",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "s_addViewToDecorViewByJs",
+            "printedName": "s_addViewToDecorViewByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_addViewToDecorViewByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC016s_addViewToDecorH4ByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_removeViewToDecorViewByJs",
+            "printedName": "s_removeViewToDecorViewByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_removeViewToDecorViewByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC019s_removeViewToDecorH4ByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_initAppLifecycleByJs",
+            "printedName": "s_initAppLifecycleByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_initAppLifecycleByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC22s_initAppLifecycleByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_getLogoPathByJs",
+            "printedName": "s_getLogoPathByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_getLogoPathByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC17s_getLogoPathByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_playAssetAudioByJs",
+            "printedName": "s_playAssetAudioByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_playAssetAudioByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC20s_playAssetAudioByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_doTimerTaskByJs",
+            "printedName": "s_doTimerTaskByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerResult",
+                "printedName": "unimoduleUtsAdvance.TimerResult",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TimerOptionsJSONObject",
+                "printedName": "unimoduleUtsAdvance.TimerOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_doTimerTaskByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC17s_doTimerTaskByJsyAA0H6ResultCAA0H17OptionsJSONObjectCFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_doIntervalTaskByJs",
+            "printedName": "s_doIntervalTaskByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerResult",
+                "printedName": "unimoduleUtsAdvance.TimerResult",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TimerOptionsJSONObject",
+                "printedName": "unimoduleUtsAdvance.TimerOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerOptionsJSONObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_doIntervalTaskByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC20s_doIntervalTaskByJsyAA11TimerResultCAA0L17OptionsJSONObjectCFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_clearIntervalTaskByJs",
+            "printedName": "s_clearIntervalTaskByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TimerResult",
+                "printedName": "unimoduleUtsAdvance.TimerResult",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceTimerResult"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSNumber",
+                "printedName": "Foundation.NSNumber",
+                "usr": "c:objc(cs)NSNumber"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_clearIntervalTaskByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC23s_clearIntervalTaskByJsyAA11TimerResultCSo8NSNumberCFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_getResourcePathByJs",
+            "printedName": "s_getResourcePathByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_getResourcePathByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC21s_getResourcePathByJsyySSFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_removeExampleImageViewByJs",
+            "printedName": "s_removeExampleImageViewByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_removeExampleImageViewByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC28s_removeExampleImageViewByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_inputArrayByJs",
+            "printedName": "s_inputArrayByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_inputArrayByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC16s_inputArrayByJsySbSaySSGFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_inputParamByJs",
+            "printedName": "s_inputParamByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ParamOptionsJSONObject",
+                "printedName": "unimoduleUtsAdvance.ParamOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptionsJSONObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_inputParamByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC16s_inputParamByJsySbAA0H17OptionsJSONObjectCFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_returnArrayByJs",
+            "printedName": "s_returnArrayByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_returnArrayByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC17s_returnArrayByJsSaySSGyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_returnParamByJs",
+            "printedName": "s_returnParamByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ParamOptions",
+                "printedName": "unimoduleUtsAdvance.ParamOptions",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceParamOptions"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_returnParamByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC17s_returnParamByJsAA0H7OptionsCyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_callbackArrayByJs",
+            "printedName": "s_callbackArrayByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSCallback",
+                "printedName": "DCloudUTSFoundation.UTSCallback",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_callbackArrayByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC19s_callbackArrayByJsyy19DCloudUTSFoundation11UTSCallbackCFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_callbackParamByJs",
+            "printedName": "s_callbackParamByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSCallback",
+                "printedName": "DCloudUTSFoundation.UTSCallback",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_callbackParamByJs:",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC19s_callbackParamByJsyy19DCloudUTSFoundation11UTSCallbackCFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_logStrTestByJs",
+            "printedName": "s_logStrTestByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_logStrTestByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC16s_logStrTestByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_logFloatTestByJs",
+            "printedName": "s_logFloatTestByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_logFloatTestByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC18s_logFloatTestByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_logIntTestByJs",
+            "printedName": "s_logIntTestByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_logIntTestByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC16s_logIntTestByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_logObjectTestByJs",
+            "printedName": "s_logObjectTestByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_logObjectTestByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC19s_logObjectTestByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_logFunctionTestByJs",
+            "printedName": "s_logFunctionTestByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(cm)s_logFunctionTestByJs",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC21s_logFunctionTestByJsyyFZ",
+            "moduleName": "unimoduleUtsAdvance",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UTSSDKModulesUtsAdvanceIndexSwift",
+                "printedName": "unimoduleUtsAdvance.UTSSDKModulesUtsAdvanceIndexSwift",
+                "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift(im)init",
+            "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftCACycfc",
+            "moduleName": "unimoduleUtsAdvance",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsAdvance@objc(cs)UTSSDKModulesUtsAdvanceIndexSwift",
+        "mangledName": "$s19unimoduleUtsAdvance013UTSSDKModulesbC10IndexSwiftC",
+        "moduleName": "unimoduleUtsAdvance",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsAdvanceIndexSwift",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

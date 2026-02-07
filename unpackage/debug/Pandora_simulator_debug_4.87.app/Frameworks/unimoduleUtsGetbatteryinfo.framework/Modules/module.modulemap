@@ -1,0 +1,11 @@
+framework module unimoduleUtsGetbatteryinfo {
+  umbrella header "unimoduleUtsGetbatteryinfo.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsGetbatteryinfo.Swift {
+  header "unimoduleUtsGetbatteryinfo-Swift.h"
+  requires objc
+}

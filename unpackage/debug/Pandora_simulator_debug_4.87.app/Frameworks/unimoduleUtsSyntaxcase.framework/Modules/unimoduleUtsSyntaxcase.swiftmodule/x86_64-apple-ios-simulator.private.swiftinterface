@@ -1,0 +1,407 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios12.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsSyntaxcase
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsSyntaxcase
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseSyncOptions) @objcMembers public class SyncOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var success: ((_ res: Swift.String) -> Swift.Void)?
+  @objc public var fail: ((_ res: Swift.String) -> Swift.Void)?
+  @objc public var complete: ((_ res: Swift.String) -> Swift.Void)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public protocol RequestTask {
+  var url: Swift.String { get set }
+  func abort() -> any unimoduleUtsSyntaxcase.RequestTask
+  func onCallback(_ callback: @escaping (_ res: Swift.String) -> Swift.Void)
+  func sync(_ options: unimoduleUtsSyntaxcase.SyncOptions) -> Swift.String
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseAsyncOptions) @objcMembers public class AsyncOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var type: Swift.String!
+  @objc public var success: ((_ res: Swift.String) -> Swift.Void)!
+  @objc public var fail: ((_ res: Swift.String) -> Swift.Void)!
+  @objc public var complete: ((_ res: Swift.String) -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseSyntaxResult) @objcMembers public class SyntaxResult : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseSyncResult) @objcMembers public class SyncResult : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var msg: Swift.String!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseTestOptions) @objcMembers public class TestOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String!
+  @objc public var callback: ((_ res: Swift.String) -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func log(_ msg: Swift.String)
+public var MAX: Foundation.NSNumber
+public func testSync(_ msg: Swift.String) -> unimoduleUtsSyntaxcase.SyncResult
+public func testSyncError()
+public func testSyncWithCallback(_ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> unimoduleUtsSyntaxcase.SyntaxResult
+public func testAwaitPromise(_ res: unimoduleUtsSyntaxcase.SyntaxResult) -> DCloudUTSFoundation.UTSPromise<unimoduleUtsSyntaxcase.SyntaxResult>
+public func testAsync(_ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> DCloudUTSFoundation.UTSPromise<unimoduleUtsSyntaxcase.SyntaxResult>
+public func testAsyncParam3(_ id: Foundation.NSNumber, _ name: Swift.String, _ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> DCloudUTSFoundation.UTSPromise<unimoduleUtsSyntaxcase.SyntaxResult>
+@objc(UTSSDKModulesUtsSyntaxcaseTest) @objcMembers public class Test : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var id: Foundation.NSNumber
+  @objc public var name: Swift.String
+  @objc public static var type: Swift.String
+  @objc public init(_ id: Foundation.NSNumber, _ options: unimoduleUtsSyntaxcase.TestOptions)
+  @objc public static func testClassStaticSyncWithCallback(_ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> unimoduleUtsSyntaxcase.SyntaxResult
+  public static func testClassStaticAsync(_ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> DCloudUTSFoundation.UTSPromise<unimoduleUtsSyntaxcase.SyntaxResult>
+  @objc public func testClassSyncWithCallback(_ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> unimoduleUtsSyntaxcase.SyntaxResult
+  public func testClassAsync(_ opts: unimoduleUtsSyntaxcase.AsyncOptions) -> DCloudUTSFoundation.UTSPromise<unimoduleUtsSyntaxcase.SyntaxResult>
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseSetterTest) @objcMembers public class SetterTest : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var nickName: Swift.String {
+    @objc get
+    @objc set(value)
+  }
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc(UTSSDKModulesUtsSyntaxcaseRequestTaskImpl) @objcMembers public class RequestTaskImpl : ObjectiveC.NSObject, unimoduleUtsSyntaxcase.RequestTask, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var url: Swift.String
+  @objc public init(_ url: Swift.String)
+  public func abort() -> any unimoduleUtsSyntaxcase.RequestTask
+  @objc public func onCallback(_ callback: @escaping (_ res: Swift.String) -> Swift.Void)
+  @objc public func sync(_ options: unimoduleUtsSyntaxcase.SyncOptions) -> Swift.String
+  @objc deinit
+}
+#if compiler(>=5.3) && $NonescapableTypes
+public func request(_ url: Swift.String) -> (any unimoduleUtsSyntaxcase.RequestTask)?
+#endif
+public func Scan(_ timeMillis: Foundation.NSNumber = 60000) -> Foundation.NSNumber
+#if compiler(>=5.3) && $NonescapableTypes
+public func Scan1(_ timeMillis: Foundation.NSNumber?) -> Swift.String
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func Scan2(_ timeMillis: Foundation.NSNumber?) -> Swift.String
+#endif
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseMyClass) @objcMembers public class myClass : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc override dynamic public init()
+  @objc public func to(_ name: Swift.String) -> Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func to1(_ name: Swift.String?) -> Swift.String
+  #endif
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcasePromiseReturnDemo) @objcMembers public class PromiseReturnDemo : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var recordRet: Foundation.NSNumber
+  @objc override dynamic public init()
+  public func test1() -> DCloudUTSFoundation.UTSPromise<Swift.Bool>
+  @objc public func test2()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseReadFileOptions) @objcMembers public class ReadFileOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var url: Swift.String!
+  @objc public var success: ((_ res: DCloudUTSFoundation.ArrayBuffer) -> Swift.Void)!
+  @objc public var fail: ((_ code: Foundation.NSNumber) -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func testBigArrayBuffer(_ option: unimoduleUtsSyntaxcase.ReadFileOptions)
+public func testArrayBufferParam(_ p: DCloudUTSFoundation.ArrayBuffer)
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseCustomArrayOptions) @objcMembers public class CustomArrayOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var a: Swift.String!
+  @objc public var b: Swift.Bool
+  @objc public var c: DCloudUTSFoundation.ArrayBuffer!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func testMultyArrayBufferParam(_ option: unimoduleUtsSyntaxcase.CustomArrayOptions)
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseTestArrayBufferResult) @objcMembers public class TestArrayBufferResult : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var a: Swift.String!
+  @objc public var b: DCloudUTSFoundation.ArrayBuffer!
+  @objc public var c: unimoduleUtsSyntaxcase.TestNestedArrayBufferR!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseTestNestedArrayBufferR) @objcMembers public class TestNestedArrayBufferR : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var e: Swift.String!
+  @objc public var f: DCloudUTSFoundation.ArrayBuffer!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func testMultyReturnBuffer() -> unimoduleUtsSyntaxcase.TestArrayBufferResult
+public func testReturnedArrayBuffer() -> DCloudUTSFoundation.ArrayBuffer
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseTestStatic) @objcMembers public class TestStatic : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public static var test1: Swift.String {
+    @objc get
+  }
+  @objc public static var test2: Swift.String {
+    @objc get
+    @objc set(value)
+  }
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseSyncOptionsJSONObject) @objcMembers public class SyncOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var success: DCloudUTSFoundation.UTSCallback?
+  @objc public var fail: DCloudUTSFoundation.UTSCallback?
+  @objc public var complete: DCloudUTSFoundation.UTSCallback?
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseAsyncOptionsJSONObject) @objcMembers public class AsyncOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var type: Swift.String!
+  @objc public var success: DCloudUTSFoundation.UTSCallback!
+  @objc public var fail: DCloudUTSFoundation.UTSCallback!
+  @objc public var complete: DCloudUTSFoundation.UTSCallback!
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseTestOptionsJSONObject) @objcMembers public class TestOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var name: Swift.String!
+  @objc public var callback: DCloudUTSFoundation.UTSCallback!
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func testSyncByJs(_ msg: Swift.String) -> unimoduleUtsSyntaxcase.SyncResult
+public func testSyncErrorByJs()
+public func testSyncWithCallbackByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject) -> unimoduleUtsSyntaxcase.SyntaxResult
+#if compiler(>=5.3) && $NonescapableTypes
+public func testAsyncByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject, utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func testAsyncParam3ByJs(_ id: Foundation.NSNumber, _ name: Swift.String, _ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject, utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+#endif
+@objc(UTSSDKModulesUtsSyntaxcaseTestByJs) @objcMembers public class TestByJs : unimoduleUtsSyntaxcase.Test {
+  @objc public init(_ id: Foundation.NSNumber, _ options: unimoduleUtsSyntaxcase.TestOptionsJSONObject, _ _byJs: Swift.Bool = true)
+  @objc public static func testClassStaticSyncWithCallbackByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject) -> unimoduleUtsSyntaxcase.SyntaxResult
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func testClassStaticAsyncByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject, utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+  #endif
+  @objc public func testClassSyncWithCallbackByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject) -> unimoduleUtsSyntaxcase.SyntaxResult
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func testClassAsyncByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject, utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+  #endif
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseSetterTestByJs) @objcMembers public class SetterTestByJs : unimoduleUtsSyntaxcase.SetterTest {
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func requestByJs(_ url: Swift.String) -> Swift.Int
+public func ScanByJs(_ timeMillis: Foundation.NSNumber = 60000) -> Foundation.NSNumber
+#if compiler(>=5.3) && $NonescapableTypes
+public func Scan1ByJs(_ timeMillis: Foundation.NSNumber?) -> Swift.String
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func Scan2ByJs(_ timeMillis: Foundation.NSNumber?) -> Swift.String
+#endif
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseMyClassByJs) @objcMembers public class myClassByJs : unimoduleUtsSyntaxcase.myClass {
+  @objc public func toByJs(_ name: Swift.String) -> Swift.String
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func to1ByJs(_ name: Swift.String?) -> Swift.String
+  #endif
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcasePromiseReturnDemoByJs) @objcMembers public class PromiseReturnDemoByJs : unimoduleUtsSyntaxcase.PromiseReturnDemo {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func test1ByJs(utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+  #endif
+  @objc public func test2ByJs()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseReadFileOptionsJSONObject) @objcMembers public class ReadFileOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var url: Swift.String!
+  @objc public var success: DCloudUTSFoundation.UTSCallback!
+  @objc public var fail: DCloudUTSFoundation.UTSCallback!
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func testBigArrayBufferByJs(_ option: unimoduleUtsSyntaxcase.ReadFileOptionsJSONObject)
+public func testArrayBufferParamByJs(_ p: DCloudUTSFoundation.ArrayBuffer)
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseCustomArrayOptionsJSONObject) @objcMembers public class CustomArrayOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var a: Swift.String!
+  @objc public var b: Swift.Bool
+  @objc public var c: DCloudUTSFoundation.ArrayBuffer!
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func testMultyArrayBufferParamByJs(_ option: unimoduleUtsSyntaxcase.CustomArrayOptionsJSONObject)
+public func testMultyReturnBufferByJs() -> unimoduleUtsSyntaxcase.TestArrayBufferResult
+public func testReturnedArrayBufferByJs() -> DCloudUTSFoundation.ArrayBuffer
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseTestStaticByJs) @objcMembers public class TestStaticByJs : unimoduleUtsSyntaxcase.TestStatic {
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc(UTSSDKModulesUtsSyntaxcaseRequestTaskByJsProxy) @objcMembers public class RequestTaskByJsProxy : ObjectiveC.NSObject {
+  public var __instance: any unimoduleUtsSyntaxcase.RequestTask
+  public init(_ ins: any unimoduleUtsSyntaxcase.RequestTask)
+  @objc public var url: Swift.String {
+    @objc get
+    @objc set(value)
+  }
+  @objc public func abortByJs() -> Swift.Int
+  @objc public func onCallbackByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+  @objc public func syncByJs(_ options: unimoduleUtsSyntaxcase.SyncOptionsJSONObject) -> Swift.String
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsSyntaxcaseIndexSwift) @objcMembers public class UTSSDKModulesUtsSyntaxcaseIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_testSyncByJs(_ msg: Swift.String) -> unimoduleUtsSyntaxcase.SyncResult
+  @objc public static func s_testSyncErrorByJs()
+  @objc public static func s_testSyncWithCallbackByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject) -> unimoduleUtsSyntaxcase.SyntaxResult
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func s_testAsyncByJs(_ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject, utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func s_testAsyncParam3ByJs(_ id: Foundation.NSNumber, _ name: Swift.String, _ opts: unimoduleUtsSyntaxcase.AsyncOptionsJSONObject, utsCompletionHandler: @escaping (_ res: Any?, _ err: Any?) -> Swift.Void)
+  #endif
+  @objc public static func s_requestByJs(_ url: Swift.String) -> Swift.Int
+  @objc public static func s_ScanByJs(_ timeMillis: Foundation.NSNumber = 60000) -> Foundation.NSNumber
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func s_Scan1ByJs(_ timeMillis: Foundation.NSNumber?) -> Swift.String
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func s_Scan2ByJs(_ timeMillis: Foundation.NSNumber?) -> Swift.String
+  #endif
+  @objc public static func s_testBigArrayBufferByJs(_ option: unimoduleUtsSyntaxcase.ReadFileOptionsJSONObject)
+  @objc public static func s_testArrayBufferParamByJs(_ p: DCloudUTSFoundation.ArrayBuffer)
+  @objc public static func s_testMultyArrayBufferParamByJs(_ option: unimoduleUtsSyntaxcase.CustomArrayOptionsJSONObject)
+  @objc public static func s_testMultyReturnBufferByJs() -> unimoduleUtsSyntaxcase.TestArrayBufferResult
+  @objc public static func s_testReturnedArrayBufferByJs() -> DCloudUTSFoundation.ArrayBuffer
+  @objc override dynamic public init()
+  @objc deinit
+}

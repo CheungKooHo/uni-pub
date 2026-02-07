@@ -1,0 +1,212 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "unimoduleUtsToast",
+    "printedName": "unimoduleUtsToast",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "DCloudUTSFoundation",
+        "printedName": "DCloudUTSFoundation",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsToast"
+      },
+      {
+        "kind": "Import",
+        "name": "Dispatch",
+        "printedName": "Dispatch",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsToast"
+      },
+      {
+        "kind": "Import",
+        "name": "ToastSwiftFramework",
+        "printedName": "ToastSwiftFramework",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsToast"
+      },
+      {
+        "kind": "Function",
+        "name": "showToast",
+        "printedName": "showToast()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:17unimoduleUtsToast04showC0SbyF",
+        "mangledName": "$s17unimoduleUtsToast04showC0SbyF",
+        "moduleName": "unimoduleUtsToast",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "showToastByJs",
+        "printedName": "showToastByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:17unimoduleUtsToast04showC4ByJsSbyF",
+        "mangledName": "$s17unimoduleUtsToast04showC4ByJsSbyF",
+        "moduleName": "unimoduleUtsToast",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UTSSDKModulesUtsToastIndexSwift",
+        "printedName": "UTSSDKModulesUtsToastIndexSwift",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "s_showToastByJs",
+            "printedName": "s_showToastByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsToast@objc(cs)UTSSDKModulesUtsToastIndexSwift(cm)s_showToastByJs",
+            "mangledName": "$s17unimoduleUtsToast013UTSSDKModulesbC10IndexSwiftC06s_showC4ByJsSbyFZ",
+            "moduleName": "unimoduleUtsToast",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UTSSDKModulesUtsToastIndexSwift",
+                "printedName": "unimoduleUtsToast.UTSSDKModulesUtsToastIndexSwift",
+                "usr": "c:@M@unimoduleUtsToast@objc(cs)UTSSDKModulesUtsToastIndexSwift"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsToast@objc(cs)UTSSDKModulesUtsToastIndexSwift(im)init",
+            "mangledName": "$s17unimoduleUtsToast013UTSSDKModulesbC10IndexSwiftCACycfc",
+            "moduleName": "unimoduleUtsToast",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsToast@objc(cs)UTSSDKModulesUtsToastIndexSwift",
+        "mangledName": "$s17unimoduleUtsToast013UTSSDKModulesbC10IndexSwiftC",
+        "moduleName": "unimoduleUtsToast",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsToastIndexSwift",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": []
+}

@@ -1,0 +1,11 @@
+framework module unimoduleUtsToast {
+  umbrella header "unimoduleUtsToast.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsToast.Swift {
+  header "unimoduleUtsToast-Swift.h"
+  requires objc
+}

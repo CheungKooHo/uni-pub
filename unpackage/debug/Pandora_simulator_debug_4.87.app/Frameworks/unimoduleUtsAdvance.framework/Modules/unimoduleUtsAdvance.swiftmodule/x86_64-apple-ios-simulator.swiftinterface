@@ -1,0 +1,168 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsAdvance
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Dispatch
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsAdvance
+public func addViewToDecorView()
+public func removeViewToDecorView()
+public func initAppLifecycle()
+public func getLogoPath()
+public func playAssetAudio()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceTimerOptions) @objcMembers public class TimerOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var start: ((_ res: Swift.String) -> Swift.Void)!
+  @objc public var work: ((_ res: Swift.String) -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceTimerResult) @objcMembers public class TimerResult : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String!
+  @objc public var taskId: Foundation.NSNumber?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func doTimerTask(_ opts: unimoduleUtsAdvance.TimerOptions) -> unimoduleUtsAdvance.TimerResult
+public func doIntervalTask(_ opts: unimoduleUtsAdvance.TimerOptions) -> unimoduleUtsAdvance.TimerResult
+public func clearIntervalTask(_ taskId: Foundation.NSNumber) -> unimoduleUtsAdvance.TimerResult
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceAdvanceModuleGloabInfo) @objcMembers public class AdvanceModuleGloabInfo : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public static var imageView: UIKit.UIImageView?
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func getResourcePath(_ path: Swift.String)
+public func removeExampleImageView()
+public func inputArray(_ input: Swift.Array<Swift.String>) -> Swift.Bool
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceParamOptions) @objcMembers public class ParamOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var title: Swift.String!
+  @objc public var array: Swift.Array<Swift.String>!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func inputParam(_ option: unimoduleUtsAdvance.ParamOptions) -> Swift.Bool
+public func returnArray() -> Swift.Array<Swift.String>
+public func returnParam() -> unimoduleUtsAdvance.ParamOptions
+public typealias ParamCallback = (_ res: unimoduleUtsAdvance.ParamOptions) -> Swift.Void
+public typealias ArrayCallback = (_ res: Swift.Array<Swift.String>) -> Swift.Void
+public func callbackArray(_ callback: @escaping unimoduleUtsAdvance.ArrayCallback)
+public func callbackParam(_ callback: @escaping unimoduleUtsAdvance.ParamCallback)
+public func logStrTest()
+public func logFloatTest()
+public func logIntTest()
+public func logObjectTest()
+public func logFunctionTest()
+@objc(UTSSDKModulesUtsAdvanceUser) @objcMembers public class User : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public init(_ hostP: Swift.String, _ port: Swift.Int)
+  @objc public func describeSelf() -> Swift.String
+  @objc deinit
+}
+public func addViewToDecorViewByJs()
+public func removeViewToDecorViewByJs()
+public func initAppLifecycleByJs()
+public func getLogoPathByJs()
+public func playAssetAudioByJs()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceTimerOptionsJSONObject) @objcMembers public class TimerOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var start: DCloudUTSFoundation.UTSCallback!
+  @objc public var work: DCloudUTSFoundation.UTSCallback!
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func doTimerTaskByJs(_ opts: unimoduleUtsAdvance.TimerOptionsJSONObject) -> unimoduleUtsAdvance.TimerResult
+public func doIntervalTaskByJs(_ opts: unimoduleUtsAdvance.TimerOptionsJSONObject) -> unimoduleUtsAdvance.TimerResult
+public func clearIntervalTaskByJs(_ taskId: Foundation.NSNumber) -> unimoduleUtsAdvance.TimerResult
+public func getResourcePathByJs(_ path: Swift.String)
+public func removeExampleImageViewByJs()
+public func inputArrayByJs(_ input: Swift.Array<Swift.String>) -> Swift.Bool
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceParamOptionsJSONObject) @objcMembers public class ParamOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var title: Swift.String!
+  @objc public var array: Swift.Array<Swift.String>!
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func inputParamByJs(_ option: unimoduleUtsAdvance.ParamOptionsJSONObject) -> Swift.Bool
+public func returnArrayByJs() -> Swift.Array<Swift.String>
+public func returnParamByJs() -> unimoduleUtsAdvance.ParamOptions
+public func callbackArrayByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+public func callbackParamByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+public func logStrTestByJs()
+public func logFloatTestByJs()
+public func logIntTestByJs()
+public func logObjectTestByJs()
+public func logFunctionTestByJs()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceUserByJs) @objcMembers public class UserByJs : unimoduleUtsAdvance.User {
+  @objc public func describeSelfByJs() -> Swift.String
+  @objc override public init(_ hostP: Swift.String, _ port: Swift.Int)
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsAdvanceIndexSwift) @objcMembers public class UTSSDKModulesUtsAdvanceIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_addViewToDecorViewByJs()
+  @objc public static func s_removeViewToDecorViewByJs()
+  @objc public static func s_initAppLifecycleByJs()
+  @objc public static func s_getLogoPathByJs()
+  @objc public static func s_playAssetAudioByJs()
+  @objc public static func s_doTimerTaskByJs(_ opts: unimoduleUtsAdvance.TimerOptionsJSONObject) -> unimoduleUtsAdvance.TimerResult
+  @objc public static func s_doIntervalTaskByJs(_ opts: unimoduleUtsAdvance.TimerOptionsJSONObject) -> unimoduleUtsAdvance.TimerResult
+  @objc public static func s_clearIntervalTaskByJs(_ taskId: Foundation.NSNumber) -> unimoduleUtsAdvance.TimerResult
+  @objc public static func s_getResourcePathByJs(_ path: Swift.String)
+  @objc public static func s_removeExampleImageViewByJs()
+  @objc public static func s_inputArrayByJs(_ input: Swift.Array<Swift.String>) -> Swift.Bool
+  @objc public static func s_inputParamByJs(_ option: unimoduleUtsAdvance.ParamOptionsJSONObject) -> Swift.Bool
+  @objc public static func s_returnArrayByJs() -> Swift.Array<Swift.String>
+  @objc public static func s_returnParamByJs() -> unimoduleUtsAdvance.ParamOptions
+  @objc public static func s_callbackArrayByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+  @objc public static func s_callbackParamByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+  @objc public static func s_logStrTestByJs()
+  @objc public static func s_logFloatTestByJs()
+  @objc public static func s_logIntTestByJs()
+  @objc public static func s_logObjectTestByJs()
+  @objc public static func s_logFunctionTestByJs()
+  @objc override dynamic public init()
+  @objc deinit
+}

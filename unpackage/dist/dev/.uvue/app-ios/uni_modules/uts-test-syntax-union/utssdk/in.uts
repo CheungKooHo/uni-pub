@@ -1,0 +1,66 @@
+type Fish = {
+    swim: () => void;
+};
+type Bird = {
+    fly: () => void;
+};
+type Human = {
+    swim?: () => void;
+    fly: () => void;
+};
+function move(
+@UTSUnionTypeObject
+animal: Fish | Bird) {
+    if (resolveInOperator(animal, "swim")) {
+        return (animal as Fish).swim();
+    }
+    return (animal as Bird).fly();
+}
+function move2(
+@UTSUnionTypeObject
+animal: Fish | Bird | Human) {
+    if (resolveInOperator(animal, "swim")) {
+        if (resolveInOperator(animal, "fly")) {
+            (animal as Human).swim?.();
+        }
+        else {
+            (animal as Fish).swim();
+        }
+    }
+    else {
+        if (resolveInOperator(animal, "swim")) {
+            (animal as Human).fly();
+        }
+    }
+}
+class Test {
+    animal: UTSUnionTypeObject;
+    animal2: UTSUnionTypeObject | null = null;
+    constructor(
+    @UTSUnionTypeObject
+    animal: Fish | Bird) {
+        this.animal = animal;
+    }
+    move() {
+        if (resolveInOperator(this.animal, "swim")) {
+            (this.animal as Fish).swim();
+        }
+    }
+    move2() {
+        const animal2 = this.animal2;
+        if (animal2 != null) {
+            if (resolveInOperator(animal2!, "swim")) {
+                (animal2 as Fish).swim();
+            }
+        }
+    }
+}
+export function testIn(): string {
+    move({ swim: () => { } } as Fish);
+    move({ fly: () => { } } as Bird);
+    move2({ swim: () => { } } as Fish);
+    move2({ fly: () => { } } as Bird);
+    new Test({ swim: () => { } } as Fish).move();
+    return "testIn";
+}
+//# sourceMappingURL=in.uts.map

@@ -1,0 +1,95 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsTencentgeolocation
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import CoreLocation
+import DCloudUTSFoundation
+import Foundation
+import Swift
+import TencentLBS
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsTencentgeolocation
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTencentgeolocationLocationOptions) @objcMembers public class LocationOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var geocode: Swift.Bool
+  @objc public var success: ((_ response: unimoduleUtsTencentgeolocation.LocationResponse) -> Swift.Void)!
+  @objc public var fail: ((_ msg: Swift.String) -> Swift.Void)!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTencentgeolocationLocationResponse) @objcMembers public class LocationResponse : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String!
+  @objc public var address: Swift.String!
+  @objc public var latitude: Foundation.NSNumber!
+  @objc public var longitude: Foundation.NSNumber!
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func checkHasIntegration() -> Swift.Bool
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTencentgeolocationLBSLocation) @objcMembers public class LBSLocation : ObjectiveC.NSObject, TencentLBS.TencentLBSLocationManagerDelegate, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var locationManager: TencentLBS.TencentLBSLocationManager!
+  @objc public var locationOptions: unimoduleUtsTencentgeolocation.LocationOptions?
+  @objc public func configLocationManager() -> Swift.Bool
+  @objc public func requestPremission()
+  @objc public func getLocation(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptions) -> Swift.Bool
+  @objc public func watchPosition(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptions)
+  @objc public func clearWatch()
+  @objc public func tencentLBSLocationManager(_ manager: TencentLBS.TencentLBSLocationManager, didFailWithError error: any Swift.Error)
+  @objc public func tencentLBSLocationManager(_ manager: TencentLBS.TencentLBSLocationManager, didUpdate location: TencentLBS.TencentLBSLocation)
+  @objc override dynamic public init()
+  @objc deinit
+}
+public var LBSLocationTool: unimoduleUtsTencentgeolocation.LBSLocation
+public func requestPremission()
+public func getLocation(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptions) -> Swift.Bool
+public func watchPosition(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptions)
+public func clearWatch()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject) @objcMembers public class LocationOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var geocode: Swift.Bool
+  @objc public var success: DCloudUTSFoundation.UTSCallback!
+  @objc public var fail: DCloudUTSFoundation.UTSCallback!
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func checkHasIntegrationByJs() -> Swift.Bool
+public func requestPremissionByJs()
+public func getLocationByJs(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptionsJSONObject) -> Swift.Bool
+public func watchPositionByJs(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptionsJSONObject)
+public func clearWatchByJs()
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTencentgeolocationIndexSwift) @objcMembers public class UTSSDKModulesUtsTencentgeolocationIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_checkHasIntegrationByJs() -> Swift.Bool
+  @objc public static func s_requestPremissionByJs()
+  @objc public static func s_getLocationByJs(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptionsJSONObject) -> Swift.Bool
+  @objc public static func s_watchPositionByJs(_ locationOptions: unimoduleUtsTencentgeolocation.LocationOptionsJSONObject)
+  @objc public static func s_clearWatchByJs()
+  @objc override dynamic public init()
+  @objc deinit
+}

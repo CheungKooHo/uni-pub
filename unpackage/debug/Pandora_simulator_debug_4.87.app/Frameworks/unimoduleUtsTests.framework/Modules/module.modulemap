@@ -1,0 +1,11 @@
+framework module unimoduleUtsTests {
+  umbrella header "unimoduleUtsTests.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsTests.Swift {
+  header "unimoduleUtsTests-Swift.h"
+  requires objc
+}

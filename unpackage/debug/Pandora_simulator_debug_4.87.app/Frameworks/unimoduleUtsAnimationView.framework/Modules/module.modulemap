@@ -1,0 +1,11 @@
+framework module unimoduleUtsAnimationView {
+  umbrella header "unimoduleUtsAnimationView.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsAnimationView.Swift {
+  header "unimoduleUtsAnimationView-Swift.h"
+  requires objc
+}

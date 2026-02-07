@@ -1,0 +1,11 @@
+framework module unimoduleUtsTencentgeolocation {
+  umbrella header "unimoduleUtsTencentgeolocation.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsTencentgeolocation.Swift {
+  header "unimoduleUtsTencentgeolocation-Swift.h"
+  requires objc
+}

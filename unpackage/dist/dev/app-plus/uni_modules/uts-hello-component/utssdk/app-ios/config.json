@@ -1,0 +1,12 @@
+{
+  "components": [
+    {
+      "name": "uts-hello-container",
+      "class": "UTSSDKModulesUtsHelloComponentUtsHelloContainerComponent"
+    },
+    {
+      "name": "uts-hello-view",
+      "class": "UTSSDKModulesUtsHelloComponentUtsHelloViewComponent"
+    }
+  ]
+}

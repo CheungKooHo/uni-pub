@@ -1,0 +1,149 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/app-ios/index.uts": {
+      "md5": "22e2a0cff117c51faa33b4181a779c3b"
+    },
+    "package.json": {
+      "md5": "1a2b3b453671d6872f252564e65209c9"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Info.plist": {
+      "md5": "00754ba735ed7164c11bc8786a15d3cb"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/ToastSwiftFramework": {
+      "md5": "9e59a48143ea33d16419dc88c3f87d8a"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Headers/ToastSwiftFramework-Swift.h": {
+      "md5": "9d123cf1368c1a9f0dfe5f187b958e76"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Headers/ToastSwiftFramework.h": {
+      "md5": "e5333f7f069fc38f7f8a17664c0964b6"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/module.modulemap": {
+      "md5": "7d8f637f4b148bd3c71117107de0b9ec"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm.swiftdoc": {
+      "md5": "3c83a726054a8faaa707787700c56662"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm.swiftinterface": {
+      "md5": "0487feaf872c743ac71b28abbbab355c"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm.swiftmodule": {
+      "md5": "a6fef9f8a13f41c8ad29835d0716a226"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64-apple-ios-simulator.swiftdoc": {
+      "md5": "390b63f11192f98c743af17175efa17a"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64-apple-ios-simulator.swiftinterface": {
+      "md5": "219ff077993c9fd778e74fb624adbacd"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64-apple-ios-simulator.swiftmodule": {
+      "md5": "41f129b4508692b2817c292ea40c8658"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64-apple-ios.swiftdoc": {
+      "md5": "312f0ab504b8eea08f7f2c29f41a8255"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64-apple-ios.swiftinterface": {
+      "md5": "623344ba4c478656c68239f4faf9ba8c"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64-apple-ios.swiftmodule": {
+      "md5": "da1b0c69b5555bf0cf67b87e3915cdfa"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64.swiftdoc": {
+      "md5": "390b63f11192f98c743af17175efa17a"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64.swiftinterface": {
+      "md5": "219ff077993c9fd778e74fb624adbacd"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/arm64.swiftmodule": {
+      "md5": "41f129b4508692b2817c292ea40c8658"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/armv7-apple-ios.swiftdoc": {
+      "md5": "3c83a726054a8faaa707787700c56662"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/armv7-apple-ios.swiftinterface": {
+      "md5": "0487feaf872c743ac71b28abbbab355c"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/armv7-apple-ios.swiftmodule": {
+      "md5": "a6fef9f8a13f41c8ad29835d0716a226"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/armv7.swiftdoc": {
+      "md5": "3c83a726054a8faaa707787700c56662"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/armv7.swiftinterface": {
+      "md5": "0487feaf872c743ac71b28abbbab355c"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/armv7.swiftmodule": {
+      "md5": "a6fef9f8a13f41c8ad29835d0716a226"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/i386-apple-ios-simulator.swiftdoc": {
+      "md5": "8a0024d0182516d673938963bda832ff"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/i386-apple-ios-simulator.swiftinterface": {
+      "md5": "9d24f27d7c07f5d13eaef0201e86f9c9"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/i386-apple-ios-simulator.swiftmodule": {
+      "md5": "467a6003c3cba2c346ef219ea599412d"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/i386.swiftdoc": {
+      "md5": "8a0024d0182516d673938963bda832ff"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/i386.swiftinterface": {
+      "md5": "9d24f27d7c07f5d13eaef0201e86f9c9"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/i386.swiftmodule": {
+      "md5": "467a6003c3cba2c346ef219ea599412d"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/x86_64-apple-ios-simulator.swiftdoc": {
+      "md5": "6c50699d218fc697aba0f7409886293f"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/x86_64-apple-ios-simulator.swiftinterface": {
+      "md5": "8b79a286b7010f461ba8f6a03ec7f955"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/x86_64-apple-ios-simulator.swiftmodule": {
+      "md5": "dc545fe2220e2dc017ef96d102842d27"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/x86_64.swiftdoc": {
+      "md5": "6c50699d218fc697aba0f7409886293f"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/x86_64.swiftinterface": {
+      "md5": "8b79a286b7010f461ba8f6a03ec7f955"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/x86_64.swiftmodule": {
+      "md5": "dc545fe2220e2dc017ef96d102842d27"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/arm.swiftsourceinfo": {
+      "md5": "c7255e1c125abd5cdda0367901738a4f"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo": {
+      "md5": "6bbbd0a057a8baa9ef68cfb3909879ad"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo": {
+      "md5": "2cfe2d8683c30c6adb803079ba5c5554"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/arm64.swiftsourceinfo": {
+      "md5": "6bbbd0a057a8baa9ef68cfb3909879ad"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/armv7-apple-ios.swiftsourceinfo": {
+      "md5": "c7255e1c125abd5cdda0367901738a4f"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/armv7.swiftsourceinfo": {
+      "md5": "c7255e1c125abd5cdda0367901738a4f"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/i386-apple-ios-simulator.swiftsourceinfo": {
+      "md5": "94e76135262b2a62d2b3814514708c38"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/i386.swiftsourceinfo": {
+      "md5": "94e76135262b2a62d2b3814514708c38"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo": {
+      "md5": "1ab0b647dcef78caf5b8efe423d9cb81"
+    },
+    "utssdk/app-ios/Frameworks/ToastSwiftFramework.framework/Modules/ToastSwiftFramework.swiftmodule/Project/x86_64.swiftsourceinfo": {
+      "md5": "1ab0b647dcef78caf5b8efe423d9cb81"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+framework module unimoduleUtsAdvance {
+  umbrella header "unimoduleUtsAdvance.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsAdvance.Swift {
+  header "unimoduleUtsAdvance-Swift.h"
+  requires objc
+}

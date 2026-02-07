@@ -1,0 +1,11 @@
+export function testAssignments(): (string | number)[] {
+    const result: (number | string)[] = [];
+    let x: number | string = Math.random() < 0.5 ? 10 as number : "hello world!";
+    result.push(x);
+    x = 1 as number;
+    result.push((x as number).toFixed(2));
+    x = "goodbye!";
+    result.push((x as string).length);
+    return result;
+}
+//# sourceMappingURL=assignments.uts.map

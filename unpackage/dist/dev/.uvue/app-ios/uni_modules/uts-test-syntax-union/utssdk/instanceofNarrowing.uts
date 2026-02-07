@@ -1,0 +1,50 @@
+class Dog {
+    bark(): string {
+        return "汪汪!";
+    }
+}
+class Cat {
+    meow(): string {
+        return "喵喵~";
+    }
+}
+function handlePet(pet: Dog | Cat): string {
+    if (pet instanceof Dog) {
+        return (pet as Dog).bark();
+    }
+    else if (pet instanceof Cat) {
+        return (pet as Cat).meow();
+    }
+    return "未知";
+}
+function handleDate(date: any | null): string {
+    if (date instanceof Date) {
+        return (date as Date).toDateString();
+    }
+    return "未知";
+}
+function handleMap(map: any | null): string | null {
+    if (map instanceof Map) {
+        return (map as Map<any, any>).get("a") as string | null;
+    }
+    return "未知";
+}
+function handleSet(set: any | null): number {
+    if (set instanceof Set) {
+        return (set as Set<any>).size;
+    }
+    return -1;
+}
+export function testInstanceofNarrowing(): (string | number | null)[] {
+    return [
+        handlePet(new Dog()),
+        handlePet(new Cat()),
+        handleDate(new Date()),
+        handleDate(null),
+        handleMap(new Map<string, string>()),
+        handleMap(null),
+        handleSet(new Set<string>()),
+        handleSet(null),
+    ];
+}
+//# sourceMappingURL=instanceofNarrowing.uts.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"utils.uts","sourceRoot":"","sources":["uni_modules/uts-syntaxcase/utssdk/utils.uts"],"names":[],"mappings":"AAAA,MAAM,UAAU,GAAG,CAAC,GAAG,EAAE,MAAM;IAC7B,KAAK,CAAC,KAAK,EAAC,kDAAkD,EAAC,GAAG,CAAC,CAAC;AACtE,CAAC","sourcesContent":["export function log(msg: string) {\n  __f__('log','at uni_modules/uts-syntaxcase/utssdk/utils.uts:2',msg);\n}\n"]}

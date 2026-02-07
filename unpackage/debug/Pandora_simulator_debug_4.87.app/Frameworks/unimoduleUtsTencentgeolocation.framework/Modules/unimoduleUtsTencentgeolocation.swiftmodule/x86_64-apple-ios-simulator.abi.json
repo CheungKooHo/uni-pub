@@ -1,0 +1,3293 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "unimoduleUtsTencentgeolocation",
+    "printedName": "unimoduleUtsTencentgeolocation",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "CoreLocation",
+        "printedName": "CoreLocation",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsTencentgeolocation"
+      },
+      {
+        "kind": "Import",
+        "name": "DCloudUTSFoundation",
+        "printedName": "DCloudUTSFoundation",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsTencentgeolocation"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsTencentgeolocation"
+      },
+      {
+        "kind": "Import",
+        "name": "TencentLBS",
+        "printedName": "TencentLBS",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsTencentgeolocation"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LocationOptions",
+        "printedName": "LocationOptions",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)__$getOriginalPosition",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapH0CSgyF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "geocode",
+            "printedName": "geocode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(py)geocode",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7geocodeSbvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)geocode",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7geocodeSbvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)setGeocode:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7geocodeSbvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation15LocationOptionsC7geocodeSbvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7geocodeSbvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "success",
+            "printedName": "success",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "((unimoduleUtsTencentgeolocation.LocationResponse) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(unimoduleUtsTencentgeolocation.LocationResponse) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationResponse",
+                        "printedName": "unimoduleUtsTencentgeolocation.LocationResponse",
+                        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(py)success",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7successyAA0D8ResponseCcSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((unimoduleUtsTencentgeolocation.LocationResponse) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(unimoduleUtsTencentgeolocation.LocationResponse) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "LocationResponse",
+                            "printedName": "unimoduleUtsTencentgeolocation.LocationResponse",
+                            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)success",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7successyAA0D8ResponseCcSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((unimoduleUtsTencentgeolocation.LocationResponse) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(unimoduleUtsTencentgeolocation.LocationResponse) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "LocationResponse",
+                            "printedName": "unimoduleUtsTencentgeolocation.LocationResponse",
+                            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)setSuccess:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7successyAA0D8ResponseCcSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation15LocationOptionsC7successyAA0D8ResponseCcSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC7successyAA0D8ResponseCcSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fail",
+            "printedName": "fail",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "((Swift.String) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(py)fail",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC4failySScSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)fail",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC4failySScSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "((Swift.String) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)setFail:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC4failySScSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation15LocationOptionsC4failySScSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC4failySScSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:30unimoduleUtsTencentgeolocation15LocationOptionsCyypSgSScip",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsCyypSgSScip",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)objectForKeyedSubscript:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsCyypSgSScig",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)setObject:forKeyedSubscript:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsCyypSgSScis",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation15LocationOptionsCyypSgSSciM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsCyypSgSSciM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptions",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)init",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsCACycfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptions",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSJSONObject",
+                "printedName": "DCloudUTSFoundation.UTSJSONObject",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions(im)init:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsCyAC19DCloudUTSFoundation13UTSJSONObjectCcfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation15LocationOptionsC",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsTencentgeolocationLocationOptions",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UTSObject",
+            "printedName": "UTSObject",
+            "usr": "s:19DCloudUTSFoundation9UTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation9UTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSObject",
+            "printedName": "IUTSObject",
+            "usr": "s:19DCloudUTSFoundation10IUTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation10IUTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DCUTSSequence",
+            "printedName": "DCUTSSequence",
+            "usr": "s:19DCloudUTSFoundation13DCUTSSequenceP",
+            "mangledName": "$s19DCloudUTSFoundation13DCUTSSequenceP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DCUniIterator",
+                    "printedName": "DCloudUTSFoundation.DCUniIterator",
+                    "usr": "s:19DCloudUTSFoundation13DCUniIteratorV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LocationResponse",
+        "printedName": "LocationResponse",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)__$getOriginalPosition",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapH0CSgyF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "name",
+            "printedName": "name",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(py)name",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC4nameSSSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)name",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC4nameSSSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)setName:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC4nameSSSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation16LocationResponseC4nameSSSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC4nameSSSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "address",
+            "printedName": "address",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(py)address",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC7addressSSSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)address",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC7addressSSSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)setAddress:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC7addressSSSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation16LocationResponseC7addressSSSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC7addressSSSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "latitude",
+            "printedName": "latitude",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.NSNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSNumber",
+                    "printedName": "Foundation.NSNumber",
+                    "usr": "c:objc(cs)NSNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(py)latitude",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC8latitudeSo8NSNumberCSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)latitude",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC8latitudeSo8NSNumberCSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)setLatitude:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC8latitudeSo8NSNumberCSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation16LocationResponseC8latitudeSo8NSNumberCSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC8latitudeSo8NSNumberCSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "longitude",
+            "printedName": "longitude",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "Foundation.NSNumber?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NSNumber",
+                    "printedName": "Foundation.NSNumber",
+                    "usr": "c:objc(cs)NSNumber"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(py)longitude",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC9longitudeSo8NSNumberCSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)longitude",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC9longitudeSo8NSNumberCSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "Foundation.NSNumber?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "NSNumber",
+                        "printedName": "Foundation.NSNumber",
+                        "usr": "c:objc(cs)NSNumber"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)setLongitude:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC9longitudeSo8NSNumberCSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation16LocationResponseC9longitudeSo8NSNumberCSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC9longitudeSo8NSNumberCSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Subscript",
+            "name": "subscript",
+            "printedName": "subscript(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Any?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Subscript",
+            "usr": "s:30unimoduleUtsTencentgeolocation16LocationResponseCyypSgSScip",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseCyypSgSScip",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)objectForKeyedSubscript:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseCyypSgSScig",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Any?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)setObject:forKeyedSubscript:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseCyypSgSScis",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation16LocationResponseCyypSgSSciM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseCyypSgSSciM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationResponse",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationResponse",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)init",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseCACycfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "overriding": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationResponse",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationResponse",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UTSJSONObject",
+                "printedName": "DCloudUTSFoundation.UTSJSONObject",
+                "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse(im)init:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseCyAC19DCloudUTSFoundation13UTSJSONObjectCcfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationResponse",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation16LocationResponseC",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsTencentgeolocationLocationResponse",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "UTSObject",
+            "printedName": "UTSObject",
+            "usr": "s:19DCloudUTSFoundation9UTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation9UTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "IUTSObject",
+            "printedName": "IUTSObject",
+            "usr": "s:19DCloudUTSFoundation10IUTSObjectP",
+            "mangledName": "$s19DCloudUTSFoundation10IUTSObjectP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "DCUTSSequence",
+            "printedName": "DCUTSSequence",
+            "usr": "s:19DCloudUTSFoundation13DCUTSSequenceP",
+            "mangledName": "$s19DCloudUTSFoundation13DCUTSSequenceP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sequence",
+            "printedName": "Sequence",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Element",
+                "printedName": "Element",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Iterator",
+                "printedName": "Iterator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DCUniIterator",
+                    "printedName": "DCloudUTSFoundation.DCUniIterator",
+                    "usr": "s:19DCloudUTSFoundation13DCUniIteratorV"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:ST",
+            "mangledName": "$sST"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "checkHasIntegration",
+        "printedName": "checkHasIntegration()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation19checkHasIntegrationSbyF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation19checkHasIntegrationSbyF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LBSLocation",
+        "printedName": "LBSLocation",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "__$getOriginalPosition",
+            "printedName": "__$getOriginalPosition()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "DCloudUTSFoundation.UTSSourceMapPosition?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSSourceMapPosition",
+                    "printedName": "DCloudUTSFoundation.UTSSourceMapPosition",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSSourceMapPosition"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)__$getOriginalPosition",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC22__$getOriginalPosition19DCloudUTSFoundation012UTSSourceMapG0CSgyF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "locationManager",
+            "printedName": "locationManager",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "TencentLBS.TencentLBSLocationManager?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "TencentLBSLocationManager",
+                    "printedName": "TencentLBS.TencentLBSLocationManager",
+                    "usr": "c:objc(cs)TencentLBSLocationManager"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(py)locationManager",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationManagerSo07TencentdF0CSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "TencentLBS.TencentLBSLocationManager?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TencentLBSLocationManager",
+                        "printedName": "TencentLBS.TencentLBSLocationManager",
+                        "usr": "c:objc(cs)TencentLBSLocationManager"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)locationManager",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationManagerSo07TencentdF0CSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "TencentLBS.TencentLBSLocationManager?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "TencentLBSLocationManager",
+                        "printedName": "TencentLBS.TencentLBSLocationManager",
+                        "usr": "c:objc(cs)TencentLBSLocationManager"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)setLocationManager:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationManagerSo07TencentdF0CSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation11LBSLocationC15locationManagerSo07TencentdF0CSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationManagerSo07TencentdF0CSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "locationOptions",
+            "printedName": "locationOptions",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationOptions",
+                    "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                    "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(py)locationOptions",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationOptionsAA08LocationF0CSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "unimoduleUtsTencentgeolocation.LocationOptions?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationOptions",
+                        "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)locationOptions",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationOptionsAA08LocationF0CSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "unimoduleUtsTencentgeolocation.LocationOptions?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationOptions",
+                        "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)setLocationOptions:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationOptionsAA08LocationF0CSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation11LBSLocationC15locationOptionsAA08LocationF0CSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC15locationOptionsAA08LocationF0CSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "configLocationManager",
+            "printedName": "configLocationManager()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)configLocationManager",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC21configLocationManagerSbyF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestPremission",
+            "printedName": "requestPremission()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)requestPremission",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC17requestPremissionyyF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLocation",
+            "printedName": "getLocation(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptions",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)getLocation:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC11getLocationySbAA0F7OptionsCF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "watchPosition",
+            "printedName": "watchPosition(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptions",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)watchPosition:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC13watchPositionyyAA15LocationOptionsCF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "clearWatch",
+            "printedName": "clearWatch()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)clearWatch",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC10clearWatchyyF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "tencentLBSLocationManager",
+            "printedName": "tencentLBSLocationManager(_:didFailWithError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TencentLBSLocationManager",
+                "printedName": "TencentLBS.TencentLBSLocationManager",
+                "usr": "c:objc(cs)TencentLBSLocationManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Error",
+                "printedName": "any Swift.Error",
+                "usr": "s:s5ErrorP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)tencentLBSLocationManager:didFailWithError:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC07tencentD7Manager_16didFailWithErrorySo07TencentdF0C_s0J0_ptF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "objc_name": "tencentLBSLocationManager:didFailWithError:",
+            "declAttributes": [
+              "ObjC",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "tencentLBSLocationManager",
+            "printedName": "tencentLBSLocationManager(_:didUpdate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TencentLBSLocationManager",
+                "printedName": "TencentLBS.TencentLBSLocationManager",
+                "usr": "c:objc(cs)TencentLBSLocationManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TencentLBSLocation",
+                "printedName": "TencentLBS.TencentLBSLocation",
+                "usr": "c:objc(cs)TencentLBSLocation"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)tencentLBSLocationManager:didUpdateLocation:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC07tencentD7Manager_9didUpdateySo07TencentdF0C_So0iD0CtF",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "objc_name": "tencentLBSLocationManager:didUpdateLocation:",
+            "declAttributes": [
+              "ObjC",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LBSLocation",
+                "printedName": "unimoduleUtsTencentgeolocation.LBSLocation",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation(im)init",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationCACycfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation11LBSLocationC",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsTencentgeolocationLBSLocation",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "IUTSSourceMap",
+            "printedName": "IUTSSourceMap",
+            "usr": "s:19DCloudUTSFoundation13IUTSSourceMapP",
+            "mangledName": "$s19DCloudUTSFoundation13IUTSSourceMapP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Var",
+        "name": "LBSLocationTool",
+        "printedName": "LBSLocationTool",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "LBSLocation",
+            "printedName": "unimoduleUtsTencentgeolocation.LBSLocation",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0Cvp",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0Cvp",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "AccessControl"
+        ],
+        "hasStorage": true,
+        "accessors": [
+          {
+            "kind": "Accessor",
+            "name": "Get",
+            "printedName": "Get()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LBSLocation",
+                "printedName": "unimoduleUtsTencentgeolocation.LBSLocation",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0Cvg",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0Cvg",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "implicit": true,
+            "accessorKind": "get"
+          },
+          {
+            "kind": "Accessor",
+            "name": "Set",
+            "printedName": "Set()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LBSLocation",
+                "printedName": "unimoduleUtsTencentgeolocation.LBSLocation",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLBSLocation"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0Cvs",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0Cvs",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "implicit": true,
+            "accessorKind": "set"
+          },
+          {
+            "kind": "Accessor",
+            "name": "Modify",
+            "printedName": "Modify()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Accessor",
+            "usr": "s:30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0CvM",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation15LBSLocationToolAA0D0CvM",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "implicit": true,
+            "accessorKind": "_modify"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "requestPremission",
+        "printedName": "requestPremission()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation17requestPremissionyyF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation17requestPremissionyyF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "getLocation",
+        "printedName": "getLocation(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "LocationOptions",
+            "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation11getLocationySbAA0E7OptionsCF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation11getLocationySbAA0E7OptionsCF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "watchPosition",
+        "printedName": "watchPosition(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "LocationOptions",
+            "printedName": "unimoduleUtsTencentgeolocation.LocationOptions",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptions"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation13watchPositionyyAA15LocationOptionsCF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation13watchPositionyyAA15LocationOptionsCF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "clearWatch",
+        "printedName": "clearWatch()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation10clearWatchyyF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation10clearWatchyyF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LocationOptionsJSONObject",
+        "printedName": "LocationOptionsJSONObject",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "geocode",
+            "printedName": "geocode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(py)geocode",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7geocodeSbvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)geocode",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7geocodeSbvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)setGeocode:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7geocodeSbvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7geocodeSbvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7geocodeSbvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "success",
+            "printedName": "success",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "DCloudUTSFoundation.UTSCallback?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSCallback",
+                    "printedName": "DCloudUTSFoundation.UTSCallback",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(py)success",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7success19DCloudUTSFoundation11UTSCallbackCSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)success",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7success19DCloudUTSFoundation11UTSCallbackCSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)setSuccess:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7success19DCloudUTSFoundation11UTSCallbackCSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7success19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC7success19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fail",
+            "printedName": "fail",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ImplicitlyUnwrappedOptional",
+                "printedName": "DCloudUTSFoundation.UTSCallback?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UTSCallback",
+                    "printedName": "DCloudUTSFoundation.UTSCallback",
+                    "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(py)fail",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC4fail19DCloudUTSFoundation11UTSCallbackCSgvp",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)fail",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC4fail19DCloudUTSFoundation11UTSCallbackCSgvg",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ImplicitlyUnwrappedOptional",
+                    "printedName": "DCloudUTSFoundation.UTSCallback?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UTSCallback",
+                        "printedName": "DCloudUTSFoundation.UTSCallback",
+                        "usr": "c:@M@DCloudUTSFoundation@objc(cs)UTSCallback"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)setFail:",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC4fail19DCloudUTSFoundation11UTSCallbackCSgvs",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC4fail19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC4fail19DCloudUTSFoundation11UTSCallbackCSgvM",
+                "moduleName": "unimoduleUtsTencentgeolocation",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptionsJSONObject",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject(im)init",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectCACycfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation25LocationOptionsJSONObjectC",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "checkHasIntegrationByJs",
+        "printedName": "checkHasIntegrationByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation23checkHasIntegrationByJsSbyF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation23checkHasIntegrationByJsSbyF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "requestPremissionByJs",
+        "printedName": "requestPremissionByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation21requestPremissionByJsyyF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation21requestPremissionByJsyyF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "getLocationByJs",
+        "printedName": "getLocationByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "LocationOptionsJSONObject",
+            "printedName": "unimoduleUtsTencentgeolocation.LocationOptionsJSONObject",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation15getLocationByJsySbAA0E17OptionsJSONObjectCF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation15getLocationByJsySbAA0E17OptionsJSONObjectCF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "watchPositionByJs",
+        "printedName": "watchPositionByJs(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "LocationOptionsJSONObject",
+            "printedName": "unimoduleUtsTencentgeolocation.LocationOptionsJSONObject",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation17watchPositionByJsyyAA25LocationOptionsJSONObjectCF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation17watchPositionByJsyyAA25LocationOptionsJSONObjectCF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "clearWatchByJs",
+        "printedName": "clearWatchByJs()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:30unimoduleUtsTencentgeolocation14clearWatchByJsyyF",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation14clearWatchByJsyyF",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UTSSDKModulesUtsTencentgeolocationIndexSwift",
+        "printedName": "UTSSDKModulesUtsTencentgeolocationIndexSwift",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "s_checkHasIntegrationByJs",
+            "printedName": "s_checkHasIntegrationByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift(cm)s_checkHasIntegrationByJs",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftC25s_checkHasIntegrationByJsSbyFZ",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_requestPremissionByJs",
+            "printedName": "s_requestPremissionByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift(cm)s_requestPremissionByJs",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftC23s_requestPremissionByJsyyFZ",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_getLocationByJs",
+            "printedName": "s_getLocationByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptionsJSONObject",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift(cm)s_getLocationByJs:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftC17s_getLocationByJsySbAA0H17OptionsJSONObjectCFZ",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_watchPositionByJs",
+            "printedName": "s_watchPositionByJs(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationOptionsJSONObject",
+                "printedName": "unimoduleUtsTencentgeolocation.LocationOptionsJSONObject",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationLocationOptionsJSONObject"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift(cm)s_watchPositionByJs:",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftC19s_watchPositionByJsyyAA25LocationOptionsJSONObjectCFZ",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "s_clearWatchByJs",
+            "printedName": "s_clearWatchByJs()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift(cm)s_clearWatchByJs",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftC16s_clearWatchByJsyyFZ",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UTSSDKModulesUtsTencentgeolocationIndexSwift",
+                "printedName": "unimoduleUtsTencentgeolocation.UTSSDKModulesUtsTencentgeolocationIndexSwift",
+                "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift(im)init",
+            "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftCACycfc",
+            "moduleName": "unimoduleUtsTencentgeolocation",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsTencentgeolocation@objc(cs)UTSSDKModulesUtsTencentgeolocationIndexSwift",
+        "mangledName": "$s30unimoduleUtsTencentgeolocation013UTSSDKModulesbC10IndexSwiftC",
+        "moduleName": "unimoduleUtsTencentgeolocation",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsTencentgeolocationIndexSwift",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/var\/folders\/vy\/3ctzzb_51fsdj79z4533kl3m0000gn\/T\/ios_build_device\/template\/xcode_ust_template\/uni_modules\/uts-tencentgeolocation\/utssdk\/app-ios\/src\/index.swift",
+      "kind": "BooleanLiteral",
+      "offset": 447,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/var\/folders\/vy\/3ctzzb_51fsdj79z4533kl3m0000gn\/T\/ios_build_device\/template\/xcode_ust_template\/uni_modules\/uts-tencentgeolocation\/utssdk\/app-ios\/src\/index.swift",
+      "kind": "BooleanLiteral",
+      "offset": 7610,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/assignments.uts": {
+      "md5": "eecc9500ded3f63e1ee6672ebb0e17db"
+    },
+    "utssdk/basic.uts": {
+      "md5": "3ff6484138b851c5043362747abc20f3"
+    },
+    "utssdk/controlFlowAnalysis.uts": {
+      "md5": "3ef7caee9a0743b5c80a40d15d0f5ce5"
+    },
+    "utssdk/discriminatedUnion.uts": {
+      "md5": "cb9e96d50079f2642de25be48db19ecf"
+    },
+    "utssdk/equalityNarrowing.uts": {
+      "md5": "452a3b295fd048b0aa436cc2a4dce415"
+    },
+    "utssdk/in.uts": {
+      "md5": "36ae4587e76ac91fb9712525349bee65"
+    },
+    "utssdk/index.uts": {
+      "md5": "0e387a0f61aafa344776ca3f49d3484b"
+    },
+    "utssdk/instanceofNarrowing.uts": {
+      "md5": "6b1fc1e9952088e59ff856900a5aebe3"
+    },
+    "utssdk/parameterUnion.uts": {
+      "md5": "563a9a412524303baae9bbd3c820e12e"
+    },
+    "utssdk/restParameters.uts": {
+      "md5": "68196612a9d3a68a1da4df9d008da43f"
+    },
+    "utssdk/typeof.uts": {
+      "md5": "675c239126ebce9c70641b60ac3a1fe1"
+    },
+    "package.json": {
+      "md5": "2d269757b85f5aaaa19c54a0dbdb1139"
+    }
+  }
+}

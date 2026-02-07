@@ -1,0 +1,11 @@
+framework module unimoduleUtsScreenshotListener {
+  umbrella header "unimoduleUtsScreenshotListener.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsScreenshotListener.Swift {
+  header "unimoduleUtsScreenshotListener-Swift.h"
+  requires objc
+}

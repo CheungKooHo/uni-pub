@@ -1,0 +1,80 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsHelloworld
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsHelloworld
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsHelloworldInputJSON) @objcMembers public class inputJSON : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var inputText: Swift.String!
+  @objc public var errCode: Foundation.NSNumber!
+  @objc public var complete: ((_ res: unimoduleUtsHelloworld.inputJSON) -> Swift.Void)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsHelloworldJsonParamOptions) @objcMembers public class JsonParamOptions : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var input: unimoduleUtsHelloworld.inputJSON!
+  @objc public var success: ((_ res: unimoduleUtsHelloworld.inputJSON) -> Swift.Void)!
+  @objc public var fail: ((_ res: Swift.String) -> Swift.Void)?
+  @objc public var complete: ((_ res: Swift.String) -> Swift.Void)?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func callWithoutParam(_ success: @escaping () -> Swift.Void) -> DCloudUTSFoundation.UTSJSONObject
+public func callWithStringParam(_ input: Swift.String, _ success: @escaping (_ res: Swift.String) -> Swift.Void) -> DCloudUTSFoundation.UTSJSONObject
+public func callWithJSONParam(_ opts: unimoduleUtsHelloworld.JsonParamOptions) -> DCloudUTSFoundation.UTSJSONObject
+public func onCallback(_ callback: @escaping (_ sth: Swift.String) -> Swift.Void)
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsHelloworldInputJSONJSONObject) @objcMembers public class inputJSONJSONObject : ObjectiveC.NSObject {
+  @objc public var inputText: Swift.String!
+  @objc public var errCode: Foundation.NSNumber!
+  @objc public var complete: DCloudUTSFoundation.UTSCallback?
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsHelloworldJsonParamOptionsJSONObject) @objcMembers public class JsonParamOptionsJSONObject : ObjectiveC.NSObject {
+  @objc public var input: unimoduleUtsHelloworld.inputJSONJSONObject!
+  @objc public var success: DCloudUTSFoundation.UTSCallback!
+  @objc public var fail: DCloudUTSFoundation.UTSCallback?
+  @objc public var complete: DCloudUTSFoundation.UTSCallback?
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func callWithoutParamByJs(_ success: DCloudUTSFoundation.UTSCallback) -> DCloudUTSFoundation.UTSJSONObject
+public func callWithStringParamByJs(_ input: Swift.String, _ success: DCloudUTSFoundation.UTSCallback) -> DCloudUTSFoundation.UTSJSONObject
+public func callWithJSONParamByJs(_ opts: unimoduleUtsHelloworld.JsonParamOptionsJSONObject) -> DCloudUTSFoundation.UTSJSONObject
+public func onCallbackByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsHelloworldIndexSwift) @objcMembers public class UTSSDKModulesUtsHelloworldIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_callWithoutParamByJs(_ success: DCloudUTSFoundation.UTSCallback) -> DCloudUTSFoundation.UTSJSONObject
+  @objc public static func s_callWithStringParamByJs(_ input: Swift.String, _ success: DCloudUTSFoundation.UTSCallback) -> DCloudUTSFoundation.UTSJSONObject
+  @objc public static func s_callWithJSONParamByJs(_ opts: unimoduleUtsHelloworld.JsonParamOptionsJSONObject) -> DCloudUTSFoundation.UTSJSONObject
+  @objc public static func s_onCallbackByJs(_ callback: DCloudUTSFoundation.UTSCallback)
+  @objc override dynamic public init()
+  @objc deinit
+}

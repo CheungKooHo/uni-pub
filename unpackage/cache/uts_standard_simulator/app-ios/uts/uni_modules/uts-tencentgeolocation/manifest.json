@@ -1,0 +1,59 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/app-ios/index.uts": {
+      "md5": "34b46e9528898850075e2e865cdf1d06"
+    },
+    "utssdk/interface.uts": {
+      "md5": "cfcda3529ad645ff91e1ef48196c548c"
+    },
+    "package.json": {
+      "md5": "2e8b8807e5a0bbc9b346c70c9d174078"
+    },
+    "utssdk/app-ios/config.json": {
+      "md5": "b11323937df3886e510fa2b3858bd526"
+    },
+    "utssdk/app-ios/info.plist": {
+      "md5": "73cdeff8ce2cf965336e3e5bcf243c68"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/Info.plist": {
+      "md5": "5b05f988e68179e11db2fe39ef644810"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/TencentLBS": {
+      "md5": "a2e376b7ce076a9ca3acad2ef3d1139d"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/Headers/TencentLBS.h": {
+      "md5": "320ffa52e279c809ad112d1ec1aad507"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/Headers/TencentLBSLocation.h": {
+      "md5": "f83ef38e6eb4013be6e95347977a2e07"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/Headers/TencentLBSLocationManager.h": {
+      "md5": "f772f75a617e1cea6c64d639a028f892"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/Headers/TencentLBSLocationUtils.h": {
+      "md5": "f147e7c81672d6487b4b1d6e1a062d18"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/Modules/module.modulemap": {
+      "md5": "322bdfccb5c4bfca52471dd29e22ac0d"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/_CodeSignature/CodeDirectory": {
+      "md5": "dc1ad36722a9bf07585380f1c3559e3f"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/_CodeSignature/CodeRequirements": {
+      "md5": "785e8433b0ab94cd48fcdf236ce9ca0a"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/_CodeSignature/CodeRequirements-1": {
+      "md5": "53f453f81feb1a34f8ea6da8975c485b"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/_CodeSignature/CodeResources": {
+      "md5": "890640d00aac92de41e2424469249ec6"
+    },
+    "utssdk/app-ios/Frameworks/TencentLBS.framework/_CodeSignature/CodeSignature": {
+      "md5": "5ac86d6f0ec5861ee40fbfd43c822902"
+    }
+  }
+}

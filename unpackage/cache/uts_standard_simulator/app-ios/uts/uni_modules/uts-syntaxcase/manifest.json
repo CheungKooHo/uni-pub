@@ -1,0 +1,26 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/index.uts": {
+      "md5": "c5d6bd6acfe262e97a07f83da767c11c"
+    },
+    "utssdk/interface.uts": {
+      "md5": "fc0a69dd663d0d07029ab8e8b00f8c6d"
+    },
+    "utssdk/utils.uts": {
+      "md5": "d7433392dd505530166761d30729c71b"
+    },
+    "package.json": {
+      "md5": "a6262f6a3cd3c6cee4269912a4e174e7"
+    },
+    "utssdk/app-ios/config.json": {
+      "md5": "f37a366f8acc92529123de3aeec8c4f3"
+    },
+    "utssdk/app-ios/readFile.swift": {
+      "md5": "dcca50a91f3a74543d478eabeb2cce82"
+    }
+  }
+}

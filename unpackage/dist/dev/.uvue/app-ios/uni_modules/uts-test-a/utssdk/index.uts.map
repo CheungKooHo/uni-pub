@@ -1,0 +1,1 @@
+{"version":3,"file":"index.uts","sourceRoot":"","sources":["uni_modules/uts-test-a/utssdk/index.uts"],"names":[],"mappings":"AAAA,MAAM,UAAU,KAAK,IAAI,MAAM;IAC9B,OAAO,IAAI,CAAC;AACb,CAAC","sourcesContent":["export function testa(): string {\n\treturn \"a1\"; \n} "]}

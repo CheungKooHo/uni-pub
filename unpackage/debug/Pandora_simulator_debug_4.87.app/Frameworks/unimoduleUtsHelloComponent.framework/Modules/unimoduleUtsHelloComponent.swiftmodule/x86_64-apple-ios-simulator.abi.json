@@ -1,0 +1,877 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "unimoduleUtsHelloComponent",
+    "printedName": "unimoduleUtsHelloComponent",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "DCloudUTSFoundation",
+        "printedName": "DCloudUTSFoundation",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsHelloComponent"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "unimoduleUtsHelloComponent"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UtsHelloContainerComponent",
+        "printedName": "UtsHelloContainerComponent",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "NVLoad",
+            "printedName": "NVLoad()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIView",
+                "printedName": "UIKit.UIView",
+                "usr": "c:objc(cs)UIView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26unimoduleUtsHelloComponent0bc9ContainerD0C6NVLoadSo6UIViewCyF",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc9ContainerD0C6NVLoadSo6UIViewCyF",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "NVLoad",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(ref:type:styles:attributes:events:weexInstance:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UtsHelloContainerComponent",
+                "printedName": "unimoduleUtsHelloComponent.UtsHelloContainerComponent",
+                "usr": "s:26unimoduleUtsHelloComponent0bc9ContainerD0C"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WXSDKInstance",
+                "printedName": "DCUniBase.WXSDKInstance",
+                "usr": "c:objc(cs)WXSDKInstance"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26unimoduleUtsHelloComponent0bc9ContainerD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfc",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc9ContainerD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfc",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithRef:type:styles:attributes:events:weexInstance:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UtsHelloContainerComponent",
+                "printedName": "unimoduleUtsHelloComponent.UtsHelloContainerComponent",
+                "usr": "s:26unimoduleUtsHelloComponent0bc9ContainerD0C"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26unimoduleUtsHelloComponent0bc9ContainerD0CACycfc",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc9ContainerD0CACycfc",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:26unimoduleUtsHelloComponent0bc9ContainerD0C",
+        "mangledName": "$s26unimoduleUtsHelloComponent0bc9ContainerD0C",
+        "moduleName": "unimoduleUtsHelloComponent",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsHelloComponentUtsHelloContainerComponent",
+        "declAttributes": [
+          "ObjCRuntimeName",
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UTSContainer",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "DCloudUTSFoundation.UTSContainer<UIKit.UIView>",
+          "DCloudUTSFoundation.UTSComponent<UIKit.UIView>",
+          "DCUniBase.DCUniComponent",
+          "DCUniBase.DCUniBaseCompenent",
+          "DCUniBase.WXComponent",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "ButtonClickListsner",
+        "printedName": "ButtonClickListsner",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "buttonClick",
+            "printedName": "buttonClick()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@unimoduleUtsHelloComponent@objc(cs)UTSSDKModulesUtsHelloComponentButtonClickListsner(im)buttonClick",
+            "mangledName": "$s26unimoduleUtsHelloComponent19ButtonClickListsnerC06buttonF0yyF",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ButtonClickListsner",
+                "printedName": "unimoduleUtsHelloComponent.ButtonClickListsner",
+                "usr": "c:@M@unimoduleUtsHelloComponent@objc(cs)UTSSDKModulesUtsHelloComponentButtonClickListsner"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@unimoduleUtsHelloComponent@objc(cs)UTSSDKModulesUtsHelloComponentButtonClickListsner(im)init",
+            "mangledName": "$s26unimoduleUtsHelloComponent19ButtonClickListsnerCACycfc",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@unimoduleUtsHelloComponent@objc(cs)UTSSDKModulesUtsHelloComponentButtonClickListsner",
+        "mangledName": "$s26unimoduleUtsHelloComponent19ButtonClickListsnerC",
+        "moduleName": "unimoduleUtsHelloComponent",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsHelloComponentButtonClickListsner",
+        "declAttributes": [
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UtsHelloViewComponent",
+        "printedName": "UtsHelloViewComponent",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "buttonText",
+            "printedName": "buttonText",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvp",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvp",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvg",
+                "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvg",
+                "moduleName": "unimoduleUtsHelloComponent",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvs",
+                "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvs",
+                "moduleName": "unimoduleUtsHelloComponent",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvM",
+                "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C10buttonTextSSvM",
+                "moduleName": "unimoduleUtsHelloComponent",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "NVLoad",
+            "printedName": "NVLoad()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIButton",
+                "printedName": "UIKit.UIButton",
+                "usr": "c:objc(cs)UIButton"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C6NVLoadSo8UIButtonCyF",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C6NVLoadSo8UIButtonCyF",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "NVLoad",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "doSth",
+            "printedName": "doSth(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C5doSthyySSF",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C5doSthyySSF",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "wx_export_method_0",
+            "printedName": "wx_export_method_0()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C18wx_export_method_0SSyFZ",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C18wx_export_method_0SSyFZ",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "__$$init",
+            "printedName": "__$$init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C8__$$inityyF",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C8__$$inityyF",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "__$$init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(ref:type:styles:attributes:events:weexInstance:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UtsHelloViewComponent",
+                "printedName": "unimoduleUtsHelloComponent.UtsHelloViewComponent",
+                "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.AnyHashable : Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[Swift.AnyHashable : Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AnyHashable",
+                        "printedName": "Swift.AnyHashable",
+                        "usr": "s:s11AnyHashableV"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Any]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Any]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProtocolComposition",
+                        "printedName": "Any"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WXSDKInstance",
+                "printedName": "DCUniBase.WXSDKInstance",
+                "usr": "c:objc(cs)WXSDKInstance"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfc",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C3ref4type6styles10attributes6events12weexInstanceACSS_SSSDys11AnyHashableVypGSgAMSayypGSgSo13WXSDKInstanceCtcfc",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithRef:type:styles:attributes:events:weexInstance:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UtsHelloViewComponent",
+                "printedName": "unimoduleUtsHelloComponent.UtsHelloViewComponent",
+                "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0CACycfc",
+            "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0CACycfc",
+            "moduleName": "unimoduleUtsHelloComponent",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:26unimoduleUtsHelloComponent0bc4ViewD0C",
+        "mangledName": "$s26unimoduleUtsHelloComponent0bc4ViewD0C",
+        "moduleName": "unimoduleUtsHelloComponent",
+        "isOpen": true,
+        "objc_name": "UTSSDKModulesUtsHelloComponentUtsHelloViewComponent",
+        "declAttributes": [
+          "ObjCRuntimeName",
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UTSComponent",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "DCloudUTSFoundation.UTSComponent<UIKit.UIButton>",
+          "DCUniBase.DCUniComponent",
+          "DCUniBase.DCUniBaseCompenent",
+          "DCUniBase.WXComponent",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/var\/folders\/vy\/3ctzzb_51fsdj79z4533kl3m0000gn\/T\/ios_build_device\/template\/xcode_ust_template\/uni_modules\/uts-hello-component\/utssdk\/app-ios\/src\/index.swift",
+      "kind": "StringLiteral",
+      "offset": 726,
+      "length": 14,
+      "value": "\"点击触发\""
+    }
+  ]
+}

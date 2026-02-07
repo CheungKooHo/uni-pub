@@ -1,0 +1,143 @@
+{
+  "version": "1",
+  "env": {
+    "compilerVersion": "4.87"
+  },
+  "files": {
+    "utssdk/Array.uts": {
+      "md5": "61946ede26ece72664532da95c90653c"
+    },
+    "utssdk/ArrayBuffer.uts": {
+      "md5": "fb4ba2d104efbad162dcdbd2a7ed807a"
+    },
+    "utssdk/Boolean.uts": {
+      "md5": "54c30d984f0fa60426b483dcb0cdc2ec"
+    },
+    "utssdk/Class.uts": {
+      "md5": "1424ffe725673f57ffa07d1af36b9e52"
+    },
+    "utssdk/Date.uts": {
+      "md5": "d927f67af67999d572b4e029470647e8"
+    },
+    "utssdk/Error.uts": {
+      "md5": "b1e8266a8453e9ee8353fa5515803451"
+    },
+    "utssdk/ForLoop.uts": {
+      "md5": "d8016397f794a0f1e0a7706cd8c8c190"
+    },
+    "utssdk/Global.uts": {
+      "md5": "9472418e1d0f60657ed59cf0fb943745"
+    },
+    "utssdk/JSON.uts": {
+      "md5": "79e25eb95c609ff7cf410510fe6b7085"
+    },
+    "utssdk/JSON_large.uts": {
+      "md5": "3b19cad71bcb5c1c488bb0a252648e59"
+    },
+    "utssdk/KeyWord.uts": {
+      "md5": "ad07d172037ff7bd7291f9305b95b5b7"
+    },
+    "utssdk/Map.uts": {
+      "md5": "6f66c6af85bcf9b0e5ec2f1ea8ab4d17"
+    },
+    "utssdk/Matchers.uts": {
+      "md5": "d7c712f83ca54c0f65adf19244029e99"
+    },
+    "utssdk/Math.uts": {
+      "md5": "78d5adbfc45cda527211d0b8568a9425"
+    },
+    "utssdk/NativeCode.uts": {
+      "md5": "bcdda6f653ff02fb8fa6c6c682bf435a"
+    },
+    "utssdk/Number.uts": {
+      "md5": "afe3251eaeb16bc3feade1796d24c79b"
+    },
+    "utssdk/Operators.uts": {
+      "md5": "45a491249106f9c4dbce13582fdc991a"
+    },
+    "utssdk/Promise.uts": {
+      "md5": "b1412a3c7a89ca36b600831a9568eb86"
+    },
+    "utssdk/ReactiveArray.uts": {
+      "md5": "d4850f0aabd139d2206c3411118d2405"
+    },
+    "utssdk/ReactiveMap.uts": {
+      "md5": "37205c0e3bffd6cf6e873c60e25b443a"
+    },
+    "utssdk/RegExp.uts": {
+      "md5": "e7227beeb0f8f81b708ad69262c82d7c"
+    },
+    "utssdk/Set.uts": {
+      "md5": "bf32b2ac3bbad39fe0832cbd945ceb4a"
+    },
+    "utssdk/String.uts": {
+      "md5": "3476f47a19b7637445249f164a2431a0"
+    },
+    "utssdk/TDataView.uts": {
+      "md5": "e7625e9ce3a5794cf63d938d477a421a"
+    },
+    "utssdk/TFloat32Array.uts": {
+      "md5": "0f43e5573727480aa756289d03d37799"
+    },
+    "utssdk/TFloat64Array.uts": {
+      "md5": "60769f2b415e0037b064b672bf806e3e"
+    },
+    "utssdk/TInt16Array.uts": {
+      "md5": "e5b168d046d6bb51458c6af584c410c4"
+    },
+    "utssdk/TInt32Array.uts": {
+      "md5": "07e46be2af3c8b5c93d7f846a9ccb59b"
+    },
+    "utssdk/TInt8Array.uts": {
+      "md5": "4a03203dc86aaf7f3aebee2aaa2689a3"
+    },
+    "utssdk/TUInt8Array.uts": {
+      "md5": "47963f314bb829b78c41d33e3b3f7a13"
+    },
+    "utssdk/TUInt8ClampedArray.uts": {
+      "md5": "32052346d5e78b73a6eef2eb5922281c"
+    },
+    "utssdk/TUint16Array.uts": {
+      "md5": "95e9cdf409454f06a9ee5b05152b4aaf"
+    },
+    "utssdk/TUint32Array.uts": {
+      "md5": "4088b026393239c68930412ec9366010"
+    },
+    "utssdk/TextDecoder.uts": {
+      "md5": "7f3fd38481bdd95da7f5ecc6a8cc6449"
+    },
+    "utssdk/TextEncoder.uts": {
+      "md5": "8342838d586ba3a5d509924fe2923b74"
+    },
+    "utssdk/Type.uts": {
+      "md5": "03810c8d64a670638bcf0c65652c2426"
+    },
+    "utssdk/UTSJSONObject.uts": {
+      "md5": "1572776ed0472faea05c3b01baef4478"
+    },
+    "utssdk/UTSXXX.uts": {
+      "md5": "15373265ed6c945b4b9b6f852a12722c"
+    },
+    "utssdk/console.uts": {
+      "md5": "867c7c278ab991cb000ead7e4754cb03"
+    },
+    "utssdk/data.uts": {
+      "md5": "b38ea6476176ea3730d06f77fb669b36"
+    },
+    "utssdk/index.uts": {
+      "md5": "dd82b92d3ddcd669843005e2048621c0"
+    },
+    "utssdk/iterator.uts": {
+      "md5": "b88e0a5172c3c2e9c108930a02aa3d70"
+    },
+    "utssdk/tests.uts": {
+      "md5": "18beb68d7d4c073a7cd4ae618778c019"
+    },
+    "package.json": {
+      "md5": "fdb20d6a1cd1f04ecfb7799f5dcf16ca"
+    },
+    "utssdk/app-ios/SwiftCode.swift": {
+      "md5": "182d241a48e0fb981a5f3bd03edcff63"
+    }
+  }
+}

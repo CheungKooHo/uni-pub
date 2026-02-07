@@ -1,0 +1,68 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsScreenshotListener
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Foundation
+import Swift
+import UIKit
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsScreenshotListener
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsScreenshotListenerOnUserCaptureScreenResult) @objcMembers public class OnUserCaptureScreenResult : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var errCode: Foundation.NSNumber!
+  @objc public var errSubject: Swift.String!
+  @objc public var errMsg: Swift.String!
+  @objc public var image: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public typealias UserCaptureScreenCallback = (_ res: unimoduleUtsScreenshotListener.OnUserCaptureScreenResult) -> Swift.Void
+public typealias OnUserCaptureScreen = (_ callback: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?) -> Swift.Void
+public typealias OffUserCaptureScreen = (_ callback: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?) -> Swift.Void
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsScreenshotListenerCaptureScreenTool) @objcMembers public class CaptureScreenTool : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public static var listener: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func listenCaptureScreen(_ callback: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?)
+  #endif
+  @objc public static func userDidTakeScreenshot()
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func removeListen(_ callback: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?)
+  #endif
+  @objc override dynamic public init()
+  @objc deinit
+}
+public var onUserCaptureScreen: (_ callback: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?) -> Swift.Void
+public var offUserCaptureScreen: (_ callback: unimoduleUtsScreenshotListener.UserCaptureScreenCallback?) -> Swift.Void
+#if compiler(>=5.3) && $NonescapableTypes
+public func onUserCaptureScreenByJs(_ callback: DCloudUTSFoundation.UTSCallback?)
+#endif
+#if compiler(>=5.3) && $NonescapableTypes
+public func offUserCaptureScreenByJs(_ callback: DCloudUTSFoundation.UTSCallback?)
+#endif
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsScreenshotListenerIndexSwift) @objcMembers public class UTSSDKModulesUtsScreenshotListenerIndexSwift : ObjectiveC.NSObject {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func s_onUserCaptureScreenByJs(_ callback: DCloudUTSFoundation.UTSCallback?)
+  #endif
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public static func s_offUserCaptureScreenByJs(_ callback: DCloudUTSFoundation.UTSCallback?)
+  #endif
+  @objc override dynamic public init()
+  @objc deinit
+}

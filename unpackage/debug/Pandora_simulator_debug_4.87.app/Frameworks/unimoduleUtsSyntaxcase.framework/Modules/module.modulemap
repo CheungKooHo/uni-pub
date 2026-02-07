@@ -1,0 +1,11 @@
+framework module unimoduleUtsSyntaxcase {
+  umbrella header "unimoduleUtsSyntaxcase.h"
+  export *
+
+  module * { export * }
+}
+
+module unimoduleUtsSyntaxcase.Swift {
+  header "unimoduleUtsSyntaxcase-Swift.h"
+  requires objc
+}

@@ -1,0 +1,621 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.2.3 effective-5.10 (swiftlang-6.2.3.3.21 clang-1700.6.3.2)
+// swift-module-flags: -target x86_64-apple-ios9.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -enforce-exclusivity=checked -Onone -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name unimoduleUtsTests
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.2.3
+import DCloudUTSFoundation
+import Foundation
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@_exported import unimoduleUtsTests
+public class Matchers<T> : DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public init(_ actual: T)
+  public func toEqual(_ expected: T)
+  public func toEqualNumber(_ expected: T)
+  @objc deinit
+}
+@objc(UTSSDKModulesUtsTestsNumberMatchers) @objcMembers public class NumberMatchers : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public init(_ actual: Foundation.NSNumber)
+  @objc public func toEqualDouble(_ expected: Foundation.NSNumber)
+  @objc deinit
+}
+#if compiler(>=5.3) && $NonescapableTypes
+public func format(_ expected: Any?, _ actual: Any?) -> Swift.String
+#endif
+public var describes: [Swift.String : unimoduleUtsTests.Result]
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsResult) @objcMembers public class Result : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var total: Foundation.NSNumber
+  @objc public var passed: [Swift.String]
+  @objc public var failed: [Swift.String]
+  @objc override dynamic public init()
+  @objc deinit
+}
+public var result: unimoduleUtsTests.Result
+public func describe(_ name: Swift.String, _ fn: @escaping () -> Swift.Void) -> unimoduleUtsTests.Result
+public func test(_ name: Swift.String, _ fn: @escaping () -> Swift.Void)
+public func expect<T>(_ value: T) -> unimoduleUtsTests.Matchers<T>
+public func expectNumber(_ value: Foundation.NSNumber) -> unimoduleUtsTests.NumberMatchers
+public func testArray() -> unimoduleUtsTests.Result
+public func getPastTwoYearsDates(_ limit: Foundation.NSNumber) -> [Swift.String]
+public func formatDate(_ date: Foundation.Date) -> Swift.String
+public func testDate() -> unimoduleUtsTests.Result
+public func testString() -> unimoduleUtsTests.Result
+public func testError() -> unimoduleUtsTests.Result
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsUser) @objcMembers public class User : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String
+  @objc public var age: Foundation.NSNumber
+  @objc override dynamic public init()
+  @objc deinit
+}
+public var passcode: Swift.String
+@objc(UTSSDKModulesUtsTestsParent) @objcMembers public class Parent : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var name: Swift.String {
+    @objc get
+    @objc set(newName)
+  }
+  @objc public static var age: Foundation.NSNumber
+  @objc public static func run() -> Swift.String
+  @objc public var address: Swift.String
+  @objc public var weight: Foundation.NSNumber
+  @objc public init(_ weight: Foundation.NSNumber)
+  @objc public func eat() -> Swift.String
+  @objc deinit
+}
+@_hasMissingDesignatedInitializers public class TestGeneric<T> : DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public var value: T?
+  @objc deinit
+}
+public func testKeyWord() -> unimoduleUtsTests.Result
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsUserJSON) @objcMembers public class UserJSON : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap, Swift.Codable {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var id: Swift.String!
+  @objc public var name: Swift.String?
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  required public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsPersonJSON) @objcMembers public class PersonJSON : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap, Swift.Codable {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var a_b: Swift.String!
+  @objc public var a_b_: Foundation.NSNumber!
+  @objc public var _class: Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  required public init(from decoder: any Swift.Decoder) throws
+  public func encode(to encoder: any Swift.Encoder) throws
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func testJSON() -> unimoduleUtsTests.Result
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsPICKER_ITEM_INFO) @objcMembers public class PICKER_ITEM_INFO : ObjectiveC.NSObject, DCloudUTSFoundation.UTSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var title: Swift.String!
+  @objc public var id: Swift.String?
+  @objc public var children: [unimoduleUtsTests.PICKER_ITEM_INFO]?
+  @objc public var disabled: Swift.Bool
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public subscript(key: Swift.String) -> Any? {
+    @objc get
+    @objc set
+  }
+  #endif
+  @objc override dynamic public init()
+  @objc public init(_ obj: DCloudUTSFoundation.UTSJSONObject)
+  public typealias Element = Swift.String
+  public typealias Iterator = DCloudUTSFoundation.DCUniIterator
+  @objc deinit
+}
+public func testJSONLarge() -> unimoduleUtsTests.Result
+public var mockData: DCloudUTSFoundation.UTSJSONObject
+public func testUTSJSONObject() -> unimoduleUtsTests.Result
+@objc(UTSSDKModulesUtsTestsTestA) @objcMembers public class TestA : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var id: Swift.String
+  @objc public var name: Swift.String
+  @objc public init(_ id: Swift.String, _ name: Swift.String)
+  @objc public func test() -> DCloudUTSFoundation.UTSJSONObject
+  @objc deinit
+}
+public func testConsole() -> unimoduleUtsTests.Result
+public func testNumber() -> unimoduleUtsTests.Result
+public func testMap() -> unimoduleUtsTests.Result
+public func testSet() -> unimoduleUtsTests.Result
+public func testOperators() -> unimoduleUtsTests.Result
+public func testMath() -> unimoduleUtsTests.Result
+public func testRegExp() -> unimoduleUtsTests.Result
+public func testForLoop() -> unimoduleUtsTests.Result
+public func testGlobal() -> unimoduleUtsTests.Result
+public func testNativeCode() -> unimoduleUtsTests.Result
+public func testPromise() -> unimoduleUtsTests.Result
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTDataView) @objcMembers public class TDataView : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func setConstructor()
+  @objc public func setInt8()
+  @objc public func setFloat32()
+  @objc public func setFloat64()
+  @objc public func setInt16()
+  @objc public func setInt32()
+  @objc public func setUint16()
+  @objc public func setUint32()
+  @objc public func setUint8()
+  @objc public func numberEquals(_ a: Foundation.NSNumber, _ b: Foundation.NSNumber) -> Swift.Bool
+  @objc public func doTestDataViewBigEndian()
+  @objc public func doTestDataViewLittleEndian()
+  @objc public func doTestTypedArrayBigEndian()
+  @objc public func doTestTypedArrayLittleEndian()
+  @objc public func doTestDataViewFloats()
+  @objc public func doTestTypedArrayFloats()
+  @objc public func doIterations(_ littleEndian: Swift.Bool, _ dataView: Swift.Bool)
+  @objc public func makeBuffer(_ size: Foundation.NSNumber, _ littleEndian: Swift.Bool) -> DCloudUTSFoundation.ArrayBuffer
+  @objc public func doOneIterationDV(_ buffer: DCloudUTSFoundation.ArrayBuffer, _ littleEndian: Swift.Bool)
+  @objc public func doOneIterationJS(_ buffer: DCloudUTSFoundation.ArrayBuffer, _ littleEndian: Swift.Bool)
+  @objc public func doFloatIterations(_ dataView: Swift.Bool)
+  @objc public func makeFloatBuffer() -> DCloudUTSFoundation.ArrayBuffer
+  @objc public func doOneFloatIterationDV(_ buffer: DCloudUTSFoundation.ArrayBuffer)
+  @objc public func doOneFloatIterationJS(_ buffer: DCloudUTSFoundation.ArrayBuffer)
+  @objc override dynamic public init()
+  @objc deinit
+}
+@objc(UTSSDKModulesUtsTestsBigEndian) @objcMembers public class BigEndian : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public init(_ buffer: DCloudUTSFoundation.ArrayBuffer)
+  @objc public func getInt8(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getUint8(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getInt16(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getUint16(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getInt32(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getUint32(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc deinit
+}
+@objc(UTSSDKModulesUtsTestsLittleEndian) @objcMembers public class LittleEndian : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public init(_ buffer: DCloudUTSFoundation.ArrayBuffer)
+  @objc public func getInt8(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getUint8(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getInt16(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getUint16(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getInt32(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc public func getUint32(_ byteOffset: Foundation.NSNumber) -> Foundation.NSNumber
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTFloat32Array) @objcMembers public class TFloat32Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testfloat32()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTFloat64Array) @objcMembers public class TFloat64Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testfloat64()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTInt8Array) @objcMembers public class TInt8Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTInt16Array) @objcMembers public class TInt16Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTInt32Array) @objcMembers public class TInt32Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testInt32Array()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTUint8Array) @objcMembers public class TUint8Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func of()
+  @objc public func from()
+  @objc public func testMAX()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTUint8ClampedArray) @objcMembers public class TUint8ClampedArray : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testMAX()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTUint16Array) @objcMembers public class TUint16Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testuint16()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTUint32Array) @objcMembers public class TUint32Array : ObjectiveC.NSObject, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public func test()
+  @objc public func from()
+  @objc public func of()
+  @objc public func testuint32()
+  @objc public func testConstructor()
+  @objc public func testSet()
+  @objc public func testCopyWith()
+  @objc public func testEvery()
+  @objc public func testFill()
+  @objc public func testFilter()
+  @objc public func find()
+  @objc public func findIndex()
+  @objc public func foreach()
+  @objc public func iterator()
+  @objc public func includes()
+  @objc public func indexOf()
+  @objc public func join()
+  @objc public func keys()
+  @objc public func map()
+  @objc public func reduce()
+  @objc public func reduceRight()
+  @objc public func reverse()
+  @objc public func slice()
+  @objc public func sort()
+  @objc public func subarray()
+  @objc public func values()
+  @objc public func arrayBufferSlice()
+  @objc public func testSome()
+  @objc override dynamic public init()
+  @objc deinit
+}
+public var tDataView: unimoduleUtsTests.TDataView
+public var float32: unimoduleUtsTests.TFloat32Array
+public var float64: unimoduleUtsTests.TFloat64Array
+public var int8: unimoduleUtsTests.TInt8Array
+public var int32: unimoduleUtsTests.TInt32Array
+public var uint8: unimoduleUtsTests.TUint8Array
+public var uint8Clamped: unimoduleUtsTests.TUint8ClampedArray
+public var uint16: unimoduleUtsTests.TUint16Array
+public var uint32: unimoduleUtsTests.TUint32Array
+public var int16: unimoduleUtsTests.TInt16Array
+public func testArrayBuffer() -> unimoduleUtsTests.Result
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTestChild) @objcMembers public class TestChild : ObjectiveC.NSObject, DCloudUTSFoundation.UTSValueIterable, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  @objc public var a: Swift.String
+  @objc public var b: Foundation.NSNumber
+  @objc public var c: Swift.Bool
+  public var holderArray: [Any?]
+  @objc public func ignoredKeys() -> [Swift.String]
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func valueIterator() -> DCloudUTSFoundation.UTSIterator<Any?>
+  #endif
+  @objc override dynamic public init()
+  public typealias T = Any?
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTestClass) @objcMembers public class TestClass : ObjectiveC.NSObject, DCloudUTSFoundation.UTSValueIterable, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public var holderArray: [Any?]
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func valueIterator() -> DCloudUTSFoundation.UTSIterator<Any?>
+  #endif
+  @objc override dynamic public init()
+  public typealias T = Any?
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTestClass2) @objcMembers public class TestClass2 : ObjectiveC.NSObject, DCloudUTSFoundation.UTSValueIterable, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public var holderArray: [Any?]
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func valueIterator() -> DCloudUTSFoundation.UTSIterator<Any?>
+  #endif
+  @objc override dynamic public init()
+  public typealias T = Any?
+  @objc deinit
+}
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsTestClass3) @objcMembers public class TestClass3 : ObjectiveC.NSObject, DCloudUTSFoundation.UTSValueIterable, DCloudUTSFoundation.IUTSSourceMap {
+  #if compiler(>=5.3) && $NonescapableTypes
+  @objc public func __$getOriginalPosition() -> DCloudUTSFoundation.UTSSourceMapPosition?
+  #endif
+  public var holderArray: [Any?]
+  #if compiler(>=5.3) && $NonescapableTypes
+  public func valueIterator() -> DCloudUTSFoundation.UTSIterator<Any?>
+  #endif
+  @objc override dynamic public init()
+  public typealias T = Any?
+  @objc deinit
+}
+public func testIterator() -> unimoduleUtsTests.Result
+public func testType() -> unimoduleUtsTests.Result
+public func testUTSXXX() -> unimoduleUtsTests.Result
+public func runTests() -> DCloudUTSFoundation.UTSJSONObject
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsResultByJs) @objcMembers public class ResultByJs : unimoduleUtsTests.Result {
+  @objc override dynamic public init()
+  @objc deinit
+}
+public func runTestsByJs() -> DCloudUTSFoundation.UTSJSONObject
+@_inheritsConvenienceInitializers @objc(UTSSDKModulesUtsTestsIndexSwift) @objcMembers public class UTSSDKModulesUtsTestsIndexSwift : ObjectiveC.NSObject {
+  @objc public static func s_runTestsByJs() -> DCloudUTSFoundation.UTSJSONObject
+  @objc override dynamic public init()
+  @objc deinit
+}

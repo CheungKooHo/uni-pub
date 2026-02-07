@@ -1,0 +1,13 @@
+function padLeft(padding: number | string, input: string): string {
+    if (typeof padding == "number") {
+        return " ".repeat(padding as number) + input;
+    }
+    return (padding as string) + input;
+}
+export function testControlFlowAnalysis(): string[] {
+    const result: string[] = [];
+    result.push(padLeft(1 as number, "hello"));
+    result.push(padLeft("1", "hello"));
+    return result;
+}
+//# sourceMappingURL=controlFlowAnalysis.uts.map
